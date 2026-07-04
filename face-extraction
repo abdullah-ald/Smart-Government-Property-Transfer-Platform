@@ -1,0 +1,230 @@
+import os
+import cv2
+import numpy as np
+import torch
+import logging
+import shutil
+import warnings
+from PIL import Image
+from facenet_pytorch import MTCNN
+from tqdm import tqdm
+
+# ── Silence FutureWarning spam from facenet_pytorch ──
+warnings.filterwarnings("ignore", category=FutureWarning)
+
+# ══════════════════════════════════════════════════════
+#  PATHS
+# ══════════════════════════════════════════════════════
+RAW_DATA_DIR       = r"C:\dataset"
+PROCESSED_DATA_DIR = r"C:\dataset\Processed_Faces"
+
+# ══════════════════════════════════════════════════════
+#  SETTINGS
+# ══════════════════════════════════════════════════════
+NUM_FRAMES          = 8    
+FACE_SIZE           = 224  
+MIN_FRAMES_REQUIRED = 8    
+
+# ══════════════════════════════════════════════════════
+#  LOGGING
+# ══════════════════════════════════════════════════════
+os.makedirs(PROCESSED_DATA_DIR, exist_ok=True)
+logging.basicConfig(
+    filename=os.path.join(PROCESSED_DATA_DIR, "extraction_log.txt"),
+    level=logging.INFO,
+    format="%(asctime)s | %(levelname)s | %(message)s"
+)
+
+# ══════════════════════════════════════════════════════
+#  GPU SETUP
+# ══════════════════════════════════════════════════════
+device = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
+print(f"\n{'='*50}")
+print(f"  Device  : {device}")
+if torch.cuda.is_available():
+    props = torch.cuda.get_device_properties(0)
+    print(f"  GPU     : {props.name}")
+    print(f"  VRAM    : {props.total_memory / 1e9:.1f} GB")
+else:
+    print("  WARNING : GPU not found — running on CPU (will be slow)")
+print(f"{'='*50}\n")
+
+# ══════════════════════════════════════════════════════
+#  MTCNN — face detector
+# ══════════════════════════════════════════════════════
+detector = MTCNN(
+    image_size=FACE_SIZE,
+    margin=40,          # wider margin captures jaw/hair deepfake boundary artifacts
+    keep_all=False,     # one face per frame (celebrity videos are single-subject)
+    post_process=False, # return raw 0-255 pixels, not normalised floats
+    device=device
+)
+print(f"  MTCNN ready on {device}\n")
+
+# ══════════════════════════════════════════════════════
+#  HELPER — centre-crop fallback when MTCNN misses a face
+# ══════════════════════════════════════════════════════
+def center_crop(img: Image.Image, size: int) -> Image.Image:
+    """
+    Used when MTCNN finds no face (dark frame, motion blur, occlusion).
+    Crops the centre square and resizes — better than discarding the frame.
+    """
+    w, h = img.size
+    c    = min(w, h)
+    l    = (w - c) // 2
+    t    = (h - c) // 2
+    return img.crop((l, t, l+c, t+c)).resize((size, size), Image.LANCZOS)
+
+# ══════════════════════════════════════════════════════
+#  CORE — process one video
+# ══════════════════════════════════════════════════════
+def process_video(video_path: str, output_dir: str) -> bool:
+ 
+    try:
+        cap   = cv2.VideoCapture(video_path)
+        total = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
+
+        # Skip videos that are too short to sample from
+        if total < NUM_FRAMES:
+            cap.release()
+            logging.warning(f"TOO SHORT ({total} frames): {video_path}")
+            return False
+
+        # Evenly spaced indices across the full video timeline
+        idxs = np.linspace(0, total - 1, NUM_FRAMES, dtype=int)
+
+        # ── Step 1: Read all frames into memory ───────────
+        frames_pil = []
+        for idx in idxs:
+            cap.set(cv2.CAP_PROP_POS_FRAMES, int(idx))
+            ok, frame = cap.read()
+            if ok:
+                frames_pil.append(
+                    Image.fromarray(cv2.cvtColor(frame, cv2.COLOR_BGR2RGB))
+                )
+        cap.release()
+
+        # Abort if too many frames were unreadable (corrupt video)
+        if len(frames_pil) < MIN_FRAMES_REQUIRED:
+            logging.warning(f"UNREADABLE FRAMES ({len(frames_pil)}/{NUM_FRAMES}): {video_path}")
+            shutil.rmtree(output_dir, ignore_errors=True)
+            return False
+
+        # ── Step 2: GPU face detection ─────────────────────
+        with torch.no_grad():
+            try:
+                
+                faces = detector(frames_pil)
+
+            except RuntimeError as cuda_oom:
+                if "out of memory" in str(cuda_oom).lower():
+                    # Safe path: VRAM too full — process one frame at a time
+                    logging.warning(f"VRAM OOM — switching to sequential: {video_path}")
+                    torch.cuda.empty_cache()
+
+                    # FIX: torch.no_grad() also wraps the sequential fallback
+                    faces = []
+                    with torch.no_grad():
+                        for img_pil in frames_pil:
+                            faces.append(detector(img_pil))
+                else:
+                    raise cuda_oom
+
+        # ── Step 3: Save faces (with centre-crop fallback) ─
+        saved = 0
+        fb    = 0   # fallback counter
+
+        for face, img_pil in zip(faces, frames_pil):
+            if face is not None:
+                # Tensor (C,H,W) → numpy (H,W,C) uint8
+                arr = face.permute(1, 2, 0).cpu().numpy()
+                pil = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8))
+            else:
+                # MTCNN missed this frame — use centre-crop
+                pil = center_crop(img_pil, FACE_SIZE)
+                fb += 1
+
+            pil.save(os.path.join(output_dir, f"frame_{saved:03d}.png"), format="PNG")
+            saved += 1
+
+        # Log how many frames needed the fallback
+        if fb:
+            logging.info(f"Fallback used {fb}/{NUM_FRAMES} frames: {video_path}")
+
+        # Strict validation — require exactly NUM_FRAMES
+        if saved < MIN_FRAMES_REQUIRED:
+            logging.warning(f"NOT ENOUGH FRAMES ({saved}/{NUM_FRAMES}): {video_path}")
+            shutil.rmtree(output_dir, ignore_errors=True)
+            return False
+
+        return True
+
+    except Exception as e:
+        logging.error(f"ERROR: {video_path} | {e}")
+        shutil.rmtree(output_dir, ignore_errors=True)
+        return False
+
+# ══════════════════════════════════════════════════════
+#  MAIN PIPELINE
+# ══════════════════════════════════════════════════════
+def main():
+    # Celeb-DF v2 folder → binary label mapping
+    categories = {
+        "Celeb-real"      : "real",
+        "YouTube-real"    : "real",
+        "Celeb-synthesis" : "fake",
+    }
+
+    total_done = 0
+    total_skip = 0
+
+    for folder, label in categories.items():
+        src = os.path.join(RAW_DATA_DIR, folder)
+
+        if not os.path.exists(src):
+            print(f"\n  ⚠  Not found, skipping: {src}")
+            continue
+
+        videos = [f for f in os.listdir(src) if f.lower().endswith(".mp4")]
+        print(f"\n[{label.upper()}] {len(videos)} videos in '{folder}'")
+
+        folder_done = 0
+        folder_skip = 0
+
+        for vid in tqdm(videos, desc=f"  {label}"):
+            name    = os.path.splitext(vid)[0]
+            out_dir = os.path.join(PROCESSED_DATA_DIR, label, name)
+
+            # Resume-safe: skip videos that are already fully extracted
+            if os.path.exists(out_dir) and len(os.listdir(out_dir)) == NUM_FRAMES:
+                folder_done += 1
+                total_done  += 1
+                continue
+
+            os.makedirs(out_dir, exist_ok=True)
+
+            if process_video(os.path.join(src, vid), out_dir):
+                folder_done += 1
+                total_done  += 1
+            else:
+                folder_skip += 1
+                total_skip  += 1
+
+            # Clear VRAM between videos to prevent fragmentation over 5000+ videos
+            if torch.cuda.is_available():
+                torch.cuda.empty_cache()
+
+        # Per-folder summary printed after each folder finishes
+        print(f"  ✅ {label.upper()} done — {folder_done} processed, {folder_skip} skipped")
+
+    # Final summary
+    print(f"\n{'='*50}")
+    print(f"  Total processed : {total_done} videos")
+    print(f"  Total skipped   : {total_skip} videos  (check extraction_log.txt)")
+    print(f"  Output          : {PROCESSED_DATA_DIR}")
+    print(f"{'='*50}")
+    logging.info(f"Pipeline complete — processed: {total_done}, skipped: {total_skip}")
+
+
+if __name__ == "__main__":
+    main()
