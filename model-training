@@ -1,0 +1,2287 @@
+{
+ "nbformat": 4,
+ "nbformat_minor": 0,
+ "metadata": {
+  "colab": {
+   "provenance": [],
+   "gpuType": "T4"
+  },
+  "kernelspec": {
+   "name": "python3",
+   "display_name": "Python 3"
+  },
+  "language_info": {
+   "name": "python"
+  },
+  "accelerator": "GPU",
+  "widgets": {
+   "application/vnd.jupyter.widget-state+json": {
+    "b3b32ad2daa94db59de8ff3d5db82205": {
+     "model_module": "@jupyter-widgets/controls",
+     "model_name": "HBoxModel",
+     "model_module_version": "1.5.0",
+     "state": {
+      "_dom_classes": [],
+      "_model_module": "@jupyter-widgets/controls",
+      "_model_module_version": "1.5.0",
+      "_model_name": "HBoxModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/controls",
+      "_view_module_version": "1.5.0",
+      "_view_name": "HBoxView",
+      "box_style": "",
+      "children": [
+       "IPY_MODEL_2d5c36f1b9cb4fffb1165e907e70c361",
+       "IPY_MODEL_414a0c12e99a44188ea40090d56fe741",
+       "IPY_MODEL_3b7159430b7e43a7a0124b3401e0b22a"
+      ],
+      "layout": "IPY_MODEL_f1dd22448868412ca244b93c79637561"
+     }
+    },
+    "2d5c36f1b9cb4fffb1165e907e70c361": {
+     "model_module": "@jupyter-widgets/controls",
+     "model_name": "HTMLModel",
+     "model_module_version": "1.5.0",
+     "state": {
+      "_dom_classes": [],
+      "_model_module": "@jupyter-widgets/controls",
+      "_model_module_version": "1.5.0",
+      "_model_name": "HTMLModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/controls",
+      "_view_module_version": "1.5.0",
+      "_view_name": "HTMLView",
+      "description": "",
+      "description_tooltip": null,
+      "layout": "IPY_MODEL_17dd01d81b1048e9bfe11d9c3e600610",
+      "placeholder": "\u200b",
+      "style": "IPY_MODEL_3d7735ed6bc54c87b5a62d8322fa1f45",
+      "value": "Loading\u2007weights:\u2007100%"
+     }
+    },
+    "414a0c12e99a44188ea40090d56fe741": {
+     "model_module": "@jupyter-widgets/controls",
+     "model_name": "FloatProgressModel",
+     "model_module_version": "1.5.0",
+     "state": {
+      "_dom_classes": [],
+      "_model_module": "@jupyter-widgets/controls",
+      "_model_module_version": "1.5.0",
+      "_model_name": "FloatProgressModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/controls",
+      "_view_module_version": "1.5.0",
+      "_view_name": "ProgressView",
+      "bar_style": "success",
+      "description": "",
+      "description_tooltip": null,
+      "layout": "IPY_MODEL_031489b4397f400eb31633676ccef046",
+      "max": 247,
+      "min": 0,
+      "orientation": "horizontal",
+      "style": "IPY_MODEL_e87d73769e5744c681dd0ecdc190f793",
+      "value": 247
+     }
+    },
+    "3b7159430b7e43a7a0124b3401e0b22a": {
+     "model_module": "@jupyter-widgets/controls",
+     "model_name": "HTMLModel",
+     "model_module_version": "1.5.0",
+     "state": {
+      "_dom_classes": [],
+      "_model_module": "@jupyter-widgets/controls",
+      "_model_module_version": "1.5.0",
+      "_model_name": "HTMLModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/controls",
+      "_view_module_version": "1.5.0",
+      "_view_name": "HTMLView",
+      "description": "",
+      "description_tooltip": null,
+      "layout": "IPY_MODEL_518cfe19351f4f30b5b29a2e5f6007ff",
+      "placeholder": "\u200b",
+      "style": "IPY_MODEL_a04087217f7c4de9b32195e892c7670a",
+      "value": "\u2007247/247\u2007[00:00&lt;00:00,\u20078194.01it/s]"
+     }
+    },
+    "f1dd22448868412ca244b93c79637561": {
+     "model_module": "@jupyter-widgets/base",
+     "model_name": "LayoutModel",
+     "model_module_version": "1.2.0",
+     "state": {
+      "_model_module": "@jupyter-widgets/base",
+      "_model_module_version": "1.2.0",
+      "_model_name": "LayoutModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/base",
+      "_view_module_version": "1.2.0",
+      "_view_name": "LayoutView",
+      "align_content": null,
+      "align_items": null,
+      "align_self": null,
+      "border": null,
+      "bottom": null,
+      "display": null,
+      "flex": null,
+      "flex_flow": null,
+      "grid_area": null,
+      "grid_auto_columns": null,
+      "grid_auto_flow": null,
+      "grid_auto_rows": null,
+      "grid_column": null,
+      "grid_gap": null,
+      "grid_row": null,
+      "grid_template_areas": null,
+      "grid_template_columns": null,
+      "grid_template_rows": null,
+      "height": null,
+      "justify_content": null,
+      "justify_items": null,
+      "left": null,
+      "margin": null,
+      "max_height": null,
+      "max_width": null,
+      "min_height": null,
+      "min_width": null,
+      "object_fit": null,
+      "object_position": null,
+      "order": null,
+      "overflow": null,
+      "overflow_x": null,
+      "overflow_y": null,
+      "padding": null,
+      "right": null,
+      "top": null,
+      "visibility": null,
+      "width": null
+     }
+    },
+    "17dd01d81b1048e9bfe11d9c3e600610": {
+     "model_module": "@jupyter-widgets/base",
+     "model_name": "LayoutModel",
+     "model_module_version": "1.2.0",
+     "state": {
+      "_model_module": "@jupyter-widgets/base",
+      "_model_module_version": "1.2.0",
+      "_model_name": "LayoutModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/base",
+      "_view_module_version": "1.2.0",
+      "_view_name": "LayoutView",
+      "align_content": null,
+      "align_items": null,
+      "align_self": null,
+      "border": null,
+      "bottom": null,
+      "display": null,
+      "flex": null,
+      "flex_flow": null,
+      "grid_area": null,
+      "grid_auto_columns": null,
+      "grid_auto_flow": null,
+      "grid_auto_rows": null,
+      "grid_column": null,
+      "grid_gap": null,
+      "grid_row": null,
+      "grid_template_areas": null,
+      "grid_template_columns": null,
+      "grid_template_rows": null,
+      "height": null,
+      "justify_content": null,
+      "justify_items": null,
+      "left": null,
+      "margin": null,
+      "max_height": null,
+      "max_width": null,
+      "min_height": null,
+      "min_width": null,
+      "object_fit": null,
+      "object_position": null,
+      "order": null,
+      "overflow": null,
+      "overflow_x": null,
+      "overflow_y": null,
+      "padding": null,
+      "right": null,
+      "top": null,
+      "visibility": null,
+      "width": null
+     }
+    },
+    "3d7735ed6bc54c87b5a62d8322fa1f45": {
+     "model_module": "@jupyter-widgets/controls",
+     "model_name": "DescriptionStyleModel",
+     "model_module_version": "1.5.0",
+     "state": {
+      "_model_module": "@jupyter-widgets/controls",
+      "_model_module_version": "1.5.0",
+      "_model_name": "DescriptionStyleModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/base",
+      "_view_module_version": "1.2.0",
+      "_view_name": "StyleView",
+      "description_width": ""
+     }
+    },
+    "031489b4397f400eb31633676ccef046": {
+     "model_module": "@jupyter-widgets/base",
+     "model_name": "LayoutModel",
+     "model_module_version": "1.2.0",
+     "state": {
+      "_model_module": "@jupyter-widgets/base",
+      "_model_module_version": "1.2.0",
+      "_model_name": "LayoutModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/base",
+      "_view_module_version": "1.2.0",
+      "_view_name": "LayoutView",
+      "align_content": null,
+      "align_items": null,
+      "align_self": null,
+      "border": null,
+      "bottom": null,
+      "display": null,
+      "flex": null,
+      "flex_flow": null,
+      "grid_area": null,
+      "grid_auto_columns": null,
+      "grid_auto_flow": null,
+      "grid_auto_rows": null,
+      "grid_column": null,
+      "grid_gap": null,
+      "grid_row": null,
+      "grid_template_areas": null,
+      "grid_template_columns": null,
+      "grid_template_rows": null,
+      "height": null,
+      "justify_content": null,
+      "justify_items": null,
+      "left": null,
+      "margin": null,
+      "max_height": null,
+      "max_width": null,
+      "min_height": null,
+      "min_width": null,
+      "object_fit": null,
+      "object_position": null,
+      "order": null,
+      "overflow": null,
+      "overflow_x": null,
+      "overflow_y": null,
+      "padding": null,
+      "right": null,
+      "top": null,
+      "visibility": null,
+      "width": null
+     }
+    },
+    "e87d73769e5744c681dd0ecdc190f793": {
+     "model_module": "@jupyter-widgets/controls",
+     "model_name": "ProgressStyleModel",
+     "model_module_version": "1.5.0",
+     "state": {
+      "_model_module": "@jupyter-widgets/controls",
+      "_model_module_version": "1.5.0",
+      "_model_name": "ProgressStyleModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/base",
+      "_view_module_version": "1.2.0",
+      "_view_name": "StyleView",
+      "bar_color": null,
+      "description_width": ""
+     }
+    },
+    "518cfe19351f4f30b5b29a2e5f6007ff": {
+     "model_module": "@jupyter-widgets/base",
+     "model_name": "LayoutModel",
+     "model_module_version": "1.2.0",
+     "state": {
+      "_model_module": "@jupyter-widgets/base",
+      "_model_module_version": "1.2.0",
+      "_model_name": "LayoutModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/base",
+      "_view_module_version": "1.2.0",
+      "_view_name": "LayoutView",
+      "align_content": null,
+      "align_items": null,
+      "align_self": null,
+      "border": null,
+      "bottom": null,
+      "display": null,
+      "flex": null,
+      "flex_flow": null,
+      "grid_area": null,
+      "grid_auto_columns": null,
+      "grid_auto_flow": null,
+      "grid_auto_rows": null,
+      "grid_column": null,
+      "grid_gap": null,
+      "grid_row": null,
+      "grid_template_areas": null,
+      "grid_template_columns": null,
+      "grid_template_rows": null,
+      "height": null,
+      "justify_content": null,
+      "justify_items": null,
+      "left": null,
+      "margin": null,
+      "max_height": null,
+      "max_width": null,
+      "min_height": null,
+      "min_width": null,
+      "object_fit": null,
+      "object_position": null,
+      "order": null,
+      "overflow": null,
+      "overflow_x": null,
+      "overflow_y": null,
+      "padding": null,
+      "right": null,
+      "top": null,
+      "visibility": null,
+      "width": null
+     }
+    },
+    "a04087217f7c4de9b32195e892c7670a": {
+     "model_module": "@jupyter-widgets/controls",
+     "model_name": "DescriptionStyleModel",
+     "model_module_version": "1.5.0",
+     "state": {
+      "_model_module": "@jupyter-widgets/controls",
+      "_model_module_version": "1.5.0",
+      "_model_name": "DescriptionStyleModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/base",
+      "_view_module_version": "1.2.0",
+      "_view_name": "StyleView",
+      "description_width": ""
+     }
+    },
+    "9df3f6dbbf0a4e7a91268b9735f1a0a7": {
+     "model_module": "@jupyter-widgets/controls",
+     "model_name": "HBoxModel",
+     "model_module_version": "1.5.0",
+     "state": {
+      "_dom_classes": [],
+      "_model_module": "@jupyter-widgets/controls",
+      "_model_module_version": "1.5.0",
+      "_model_name": "HBoxModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/controls",
+      "_view_module_version": "1.5.0",
+      "_view_name": "HBoxView",
+      "box_style": "",
+      "children": [
+       "IPY_MODEL_a09b18ae6b1842bb91752b0a5276d45c",
+       "IPY_MODEL_ebb56abab34342ef86e8c144f5272b31",
+       "IPY_MODEL_63685f86b520476d9a53dd33fc81888c"
+      ],
+      "layout": "IPY_MODEL_bcd362a105504b1793334a149a963db2"
+     }
+    },
+    "a09b18ae6b1842bb91752b0a5276d45c": {
+     "model_module": "@jupyter-widgets/controls",
+     "model_name": "HTMLModel",
+     "model_module_version": "1.5.0",
+     "state": {
+      "_dom_classes": [],
+      "_model_module": "@jupyter-widgets/controls",
+      "_model_module_version": "1.5.0",
+      "_model_name": "HTMLModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/controls",
+      "_view_module_version": "1.5.0",
+      "_view_name": "HTMLView",
+      "description": "",
+      "description_tooltip": null,
+      "layout": "IPY_MODEL_d1bf9ddf4c99428c9281e0c2e4572c38",
+      "placeholder": "\u200b",
+      "style": "IPY_MODEL_db0c6ab21ad549c49dc6515268bcfc76",
+      "value": "\u2007\u2007train:\u2007\u2007\u20073%"
+     }
+    },
+    "ebb56abab34342ef86e8c144f5272b31": {
+     "model_module": "@jupyter-widgets/controls",
+     "model_name": "FloatProgressModel",
+     "model_module_version": "1.5.0",
+     "state": {
+      "_dom_classes": [],
+      "_model_module": "@jupyter-widgets/controls",
+      "_model_module_version": "1.5.0",
+      "_model_name": "FloatProgressModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/controls",
+      "_view_module_version": "1.5.0",
+      "_view_name": "ProgressView",
+      "bar_style": "danger",
+      "description": "",
+      "description_tooltip": null,
+      "layout": "IPY_MODEL_a74ba6cdd9844f8eb583c5247c762a7e",
+      "max": 561,
+      "min": 0,
+      "orientation": "horizontal",
+      "style": "IPY_MODEL_180f632f4f0342f593b367617e1d3c8c",
+      "value": 15
+     }
+    },
+    "63685f86b520476d9a53dd33fc81888c": {
+     "model_module": "@jupyter-widgets/controls",
+     "model_name": "HTMLModel",
+     "model_module_version": "1.5.0",
+     "state": {
+      "_dom_classes": [],
+      "_model_module": "@jupyter-widgets/controls",
+      "_model_module_version": "1.5.0",
+      "_model_name": "HTMLModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/controls",
+      "_view_module_version": "1.5.0",
+      "_view_name": "HTMLView",
+      "description": "",
+      "description_tooltip": null,
+      "layout": "IPY_MODEL_344e68b9dbe64ce5bd339e42ac7f7524",
+      "placeholder": "\u200b",
+      "style": "IPY_MODEL_c5820a4ba06949a3a031deb485152257",
+      "value": "\u200715/561\u2007[00:23&lt;12:11,\u2007\u20071.34s/it]"
+     }
+    },
+    "bcd362a105504b1793334a149a963db2": {
+     "model_module": "@jupyter-widgets/base",
+     "model_name": "LayoutModel",
+     "model_module_version": "1.2.0",
+     "state": {
+      "_model_module": "@jupyter-widgets/base",
+      "_model_module_version": "1.2.0",
+      "_model_name": "LayoutModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/base",
+      "_view_module_version": "1.2.0",
+      "_view_name": "LayoutView",
+      "align_content": null,
+      "align_items": null,
+      "align_self": null,
+      "border": null,
+      "bottom": null,
+      "display": null,
+      "flex": null,
+      "flex_flow": null,
+      "grid_area": null,
+      "grid_auto_columns": null,
+      "grid_auto_flow": null,
+      "grid_auto_rows": null,
+      "grid_column": null,
+      "grid_gap": null,
+      "grid_row": null,
+      "grid_template_areas": null,
+      "grid_template_columns": null,
+      "grid_template_rows": null,
+      "height": null,
+      "justify_content": null,
+      "justify_items": null,
+      "left": null,
+      "margin": null,
+      "max_height": null,
+      "max_width": null,
+      "min_height": null,
+      "min_width": null,
+      "object_fit": null,
+      "object_position": null,
+      "order": null,
+      "overflow": null,
+      "overflow_x": null,
+      "overflow_y": null,
+      "padding": null,
+      "right": null,
+      "top": null,
+      "visibility": null,
+      "width": null
+     }
+    },
+    "d1bf9ddf4c99428c9281e0c2e4572c38": {
+     "model_module": "@jupyter-widgets/base",
+     "model_name": "LayoutModel",
+     "model_module_version": "1.2.0",
+     "state": {
+      "_model_module": "@jupyter-widgets/base",
+      "_model_module_version": "1.2.0",
+      "_model_name": "LayoutModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/base",
+      "_view_module_version": "1.2.0",
+      "_view_name": "LayoutView",
+      "align_content": null,
+      "align_items": null,
+      "align_self": null,
+      "border": null,
+      "bottom": null,
+      "display": null,
+      "flex": null,
+      "flex_flow": null,
+      "grid_area": null,
+      "grid_auto_columns": null,
+      "grid_auto_flow": null,
+      "grid_auto_rows": null,
+      "grid_column": null,
+      "grid_gap": null,
+      "grid_row": null,
+      "grid_template_areas": null,
+      "grid_template_columns": null,
+      "grid_template_rows": null,
+      "height": null,
+      "justify_content": null,
+      "justify_items": null,
+      "left": null,
+      "margin": null,
+      "max_height": null,
+      "max_width": null,
+      "min_height": null,
+      "min_width": null,
+      "object_fit": null,
+      "object_position": null,
+      "order": null,
+      "overflow": null,
+      "overflow_x": null,
+      "overflow_y": null,
+      "padding": null,
+      "right": null,
+      "top": null,
+      "visibility": null,
+      "width": null
+     }
+    },
+    "db0c6ab21ad549c49dc6515268bcfc76": {
+     "model_module": "@jupyter-widgets/controls",
+     "model_name": "DescriptionStyleModel",
+     "model_module_version": "1.5.0",
+     "state": {
+      "_model_module": "@jupyter-widgets/controls",
+      "_model_module_version": "1.5.0",
+      "_model_name": "DescriptionStyleModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/base",
+      "_view_module_version": "1.2.0",
+      "_view_name": "StyleView",
+      "description_width": ""
+     }
+    },
+    "a74ba6cdd9844f8eb583c5247c762a7e": {
+     "model_module": "@jupyter-widgets/base",
+     "model_name": "LayoutModel",
+     "model_module_version": "1.2.0",
+     "state": {
+      "_model_module": "@jupyter-widgets/base",
+      "_model_module_version": "1.2.0",
+      "_model_name": "LayoutModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/base",
+      "_view_module_version": "1.2.0",
+      "_view_name": "LayoutView",
+      "align_content": null,
+      "align_items": null,
+      "align_self": null,
+      "border": null,
+      "bottom": null,
+      "display": null,
+      "flex": null,
+      "flex_flow": null,
+      "grid_area": null,
+      "grid_auto_columns": null,
+      "grid_auto_flow": null,
+      "grid_auto_rows": null,
+      "grid_column": null,
+      "grid_gap": null,
+      "grid_row": null,
+      "grid_template_areas": null,
+      "grid_template_columns": null,
+      "grid_template_rows": null,
+      "height": null,
+      "justify_content": null,
+      "justify_items": null,
+      "left": null,
+      "margin": null,
+      "max_height": null,
+      "max_width": null,
+      "min_height": null,
+      "min_width": null,
+      "object_fit": null,
+      "object_position": null,
+      "order": null,
+      "overflow": null,
+      "overflow_x": null,
+      "overflow_y": null,
+      "padding": null,
+      "right": null,
+      "top": null,
+      "visibility": null,
+      "width": null
+     }
+    },
+    "180f632f4f0342f593b367617e1d3c8c": {
+     "model_module": "@jupyter-widgets/controls",
+     "model_name": "ProgressStyleModel",
+     "model_module_version": "1.5.0",
+     "state": {
+      "_model_module": "@jupyter-widgets/controls",
+      "_model_module_version": "1.5.0",
+      "_model_name": "ProgressStyleModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/base",
+      "_view_module_version": "1.2.0",
+      "_view_name": "StyleView",
+      "bar_color": null,
+      "description_width": ""
+     }
+    },
+    "344e68b9dbe64ce5bd339e42ac7f7524": {
+     "model_module": "@jupyter-widgets/base",
+     "model_name": "LayoutModel",
+     "model_module_version": "1.2.0",
+     "state": {
+      "_model_module": "@jupyter-widgets/base",
+      "_model_module_version": "1.2.0",
+      "_model_name": "LayoutModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/base",
+      "_view_module_version": "1.2.0",
+      "_view_name": "LayoutView",
+      "align_content": null,
+      "align_items": null,
+      "align_self": null,
+      "border": null,
+      "bottom": null,
+      "display": null,
+      "flex": null,
+      "flex_flow": null,
+      "grid_area": null,
+      "grid_auto_columns": null,
+      "grid_auto_flow": null,
+      "grid_auto_rows": null,
+      "grid_column": null,
+      "grid_gap": null,
+      "grid_row": null,
+      "grid_template_areas": null,
+      "grid_template_columns": null,
+      "grid_template_rows": null,
+      "height": null,
+      "justify_content": null,
+      "justify_items": null,
+      "left": null,
+      "margin": null,
+      "max_height": null,
+      "max_width": null,
+      "min_height": null,
+      "min_width": null,
+      "object_fit": null,
+      "object_position": null,
+      "order": null,
+      "overflow": null,
+      "overflow_x": null,
+      "overflow_y": null,
+      "padding": null,
+      "right": null,
+      "top": null,
+      "visibility": null,
+      "width": null
+     }
+    },
+    "c5820a4ba06949a3a031deb485152257": {
+     "model_module": "@jupyter-widgets/controls",
+     "model_name": "DescriptionStyleModel",
+     "model_module_version": "1.5.0",
+     "state": {
+      "_model_module": "@jupyter-widgets/controls",
+      "_model_module_version": "1.5.0",
+      "_model_name": "DescriptionStyleModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/base",
+      "_view_module_version": "1.2.0",
+      "_view_name": "StyleView",
+      "description_width": ""
+     }
+    },
+    "b4e03202333247e18d847122c7635f6b": {
+     "model_module": "@jupyter-widgets/controls",
+     "model_name": "HBoxModel",
+     "model_module_version": "1.5.0",
+     "state": {
+      "_dom_classes": [],
+      "_model_module": "@jupyter-widgets/controls",
+      "_model_module_version": "1.5.0",
+      "_model_name": "HBoxModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/controls",
+      "_view_module_version": "1.5.0",
+      "_view_name": "HBoxView",
+      "box_style": "",
+      "children": [
+       "IPY_MODEL_c31418baeae54ba89478106663aa3280",
+       "IPY_MODEL_5a852984b4844fddbc3d4cbfd64b19b2",
+       "IPY_MODEL_28a2f815a91e46b893bd3d31e685ed69"
+      ],
+      "layout": "IPY_MODEL_5c9179ca28004246a65e79286531c9c9"
+     }
+    },
+    "c31418baeae54ba89478106663aa3280": {
+     "model_module": "@jupyter-widgets/controls",
+     "model_name": "HTMLModel",
+     "model_module_version": "1.5.0",
+     "state": {
+      "_dom_classes": [],
+      "_model_module": "@jupyter-widgets/controls",
+      "_model_module_version": "1.5.0",
+      "_model_name": "HTMLModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/controls",
+      "_view_module_version": "1.5.0",
+      "_view_name": "HTMLView",
+      "description": "",
+      "description_tooltip": null,
+      "layout": "IPY_MODEL_240333f3c2b143b0ba0592f8f7f3efb3",
+      "placeholder": "\u200b",
+      "style": "IPY_MODEL_f0e5f76e29094ed39ed6ed2b313293b2",
+      "value": "Val\u2007(threshold\u2007search):\u2007100%"
+     }
+    },
+    "5a852984b4844fddbc3d4cbfd64b19b2": {
+     "model_module": "@jupyter-widgets/controls",
+     "model_name": "FloatProgressModel",
+     "model_module_version": "1.5.0",
+     "state": {
+      "_dom_classes": [],
+      "_model_module": "@jupyter-widgets/controls",
+      "_model_module_version": "1.5.0",
+      "_model_name": "FloatProgressModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/controls",
+      "_view_module_version": "1.5.0",
+      "_view_name": "ProgressView",
+      "bar_style": "success",
+      "description": "",
+      "description_tooltip": null,
+      "layout": "IPY_MODEL_5117877ff2444ffdb83f270ba3935312",
+      "max": 124,
+      "min": 0,
+      "orientation": "horizontal",
+      "style": "IPY_MODEL_b2989c3022b74cce9758a2aa4de67f40",
+      "value": 124
+     }
+    },
+    "28a2f815a91e46b893bd3d31e685ed69": {
+     "model_module": "@jupyter-widgets/controls",
+     "model_name": "HTMLModel",
+     "model_module_version": "1.5.0",
+     "state": {
+      "_dom_classes": [],
+      "_model_module": "@jupyter-widgets/controls",
+      "_model_module_version": "1.5.0",
+      "_model_name": "HTMLModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/controls",
+      "_view_module_version": "1.5.0",
+      "_view_name": "HTMLView",
+      "description": "",
+      "description_tooltip": null,
+      "layout": "IPY_MODEL_7ed0754497d84a9ead8ca1e7a7a820d9",
+      "placeholder": "\u200b",
+      "style": "IPY_MODEL_a1feeb02ecfa4a39962695389eef70b3",
+      "value": "\u2007124/124\u2007[02:48&lt;00:00,\u2007\u20071.14s/it]"
+     }
+    },
+    "5c9179ca28004246a65e79286531c9c9": {
+     "model_module": "@jupyter-widgets/base",
+     "model_name": "LayoutModel",
+     "model_module_version": "1.2.0",
+     "state": {
+      "_model_module": "@jupyter-widgets/base",
+      "_model_module_version": "1.2.0",
+      "_model_name": "LayoutModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/base",
+      "_view_module_version": "1.2.0",
+      "_view_name": "LayoutView",
+      "align_content": null,
+      "align_items": null,
+      "align_self": null,
+      "border": null,
+      "bottom": null,
+      "display": null,
+      "flex": null,
+      "flex_flow": null,
+      "grid_area": null,
+      "grid_auto_columns": null,
+      "grid_auto_flow": null,
+      "grid_auto_rows": null,
+      "grid_column": null,
+      "grid_gap": null,
+      "grid_row": null,
+      "grid_template_areas": null,
+      "grid_template_columns": null,
+      "grid_template_rows": null,
+      "height": null,
+      "justify_content": null,
+      "justify_items": null,
+      "left": null,
+      "margin": null,
+      "max_height": null,
+      "max_width": null,
+      "min_height": null,
+      "min_width": null,
+      "object_fit": null,
+      "object_position": null,
+      "order": null,
+      "overflow": null,
+      "overflow_x": null,
+      "overflow_y": null,
+      "padding": null,
+      "right": null,
+      "top": null,
+      "visibility": null,
+      "width": null
+     }
+    },
+    "240333f3c2b143b0ba0592f8f7f3efb3": {
+     "model_module": "@jupyter-widgets/base",
+     "model_name": "LayoutModel",
+     "model_module_version": "1.2.0",
+     "state": {
+      "_model_module": "@jupyter-widgets/base",
+      "_model_module_version": "1.2.0",
+      "_model_name": "LayoutModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/base",
+      "_view_module_version": "1.2.0",
+      "_view_name": "LayoutView",
+      "align_content": null,
+      "align_items": null,
+      "align_self": null,
+      "border": null,
+      "bottom": null,
+      "display": null,
+      "flex": null,
+      "flex_flow": null,
+      "grid_area": null,
+      "grid_auto_columns": null,
+      "grid_auto_flow": null,
+      "grid_auto_rows": null,
+      "grid_column": null,
+      "grid_gap": null,
+      "grid_row": null,
+      "grid_template_areas": null,
+      "grid_template_columns": null,
+      "grid_template_rows": null,
+      "height": null,
+      "justify_content": null,
+      "justify_items": null,
+      "left": null,
+      "margin": null,
+      "max_height": null,
+      "max_width": null,
+      "min_height": null,
+      "min_width": null,
+      "object_fit": null,
+      "object_position": null,
+      "order": null,
+      "overflow": null,
+      "overflow_x": null,
+      "overflow_y": null,
+      "padding": null,
+      "right": null,
+      "top": null,
+      "visibility": null,
+      "width": null
+     }
+    },
+    "f0e5f76e29094ed39ed6ed2b313293b2": {
+     "model_module": "@jupyter-widgets/controls",
+     "model_name": "DescriptionStyleModel",
+     "model_module_version": "1.5.0",
+     "state": {
+      "_model_module": "@jupyter-widgets/controls",
+      "_model_module_version": "1.5.0",
+      "_model_name": "DescriptionStyleModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/base",
+      "_view_module_version": "1.2.0",
+      "_view_name": "StyleView",
+      "description_width": ""
+     }
+    },
+    "5117877ff2444ffdb83f270ba3935312": {
+     "model_module": "@jupyter-widgets/base",
+     "model_name": "LayoutModel",
+     "model_module_version": "1.2.0",
+     "state": {
+      "_model_module": "@jupyter-widgets/base",
+      "_model_module_version": "1.2.0",
+      "_model_name": "LayoutModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/base",
+      "_view_module_version": "1.2.0",
+      "_view_name": "LayoutView",
+      "align_content": null,
+      "align_items": null,
+      "align_self": null,
+      "border": null,
+      "bottom": null,
+      "display": null,
+      "flex": null,
+      "flex_flow": null,
+      "grid_area": null,
+      "grid_auto_columns": null,
+      "grid_auto_flow": null,
+      "grid_auto_rows": null,
+      "grid_column": null,
+      "grid_gap": null,
+      "grid_row": null,
+      "grid_template_areas": null,
+      "grid_template_columns": null,
+      "grid_template_rows": null,
+      "height": null,
+      "justify_content": null,
+      "justify_items": null,
+      "left": null,
+      "margin": null,
+      "max_height": null,
+      "max_width": null,
+      "min_height": null,
+      "min_width": null,
+      "object_fit": null,
+      "object_position": null,
+      "order": null,
+      "overflow": null,
+      "overflow_x": null,
+      "overflow_y": null,
+      "padding": null,
+      "right": null,
+      "top": null,
+      "visibility": null,
+      "width": null
+     }
+    },
+    "b2989c3022b74cce9758a2aa4de67f40": {
+     "model_module": "@jupyter-widgets/controls",
+     "model_name": "ProgressStyleModel",
+     "model_module_version": "1.5.0",
+     "state": {
+      "_model_module": "@jupyter-widgets/controls",
+      "_model_module_version": "1.5.0",
+      "_model_name": "ProgressStyleModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/base",
+      "_view_module_version": "1.2.0",
+      "_view_name": "StyleView",
+      "bar_color": null,
+      "description_width": ""
+     }
+    },
+    "7ed0754497d84a9ead8ca1e7a7a820d9": {
+     "model_module": "@jupyter-widgets/base",
+     "model_name": "LayoutModel",
+     "model_module_version": "1.2.0",
+     "state": {
+      "_model_module": "@jupyter-widgets/base",
+      "_model_module_version": "1.2.0",
+      "_model_name": "LayoutModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/base",
+      "_view_module_version": "1.2.0",
+      "_view_name": "LayoutView",
+      "align_content": null,
+      "align_items": null,
+      "align_self": null,
+      "border": null,
+      "bottom": null,
+      "display": null,
+      "flex": null,
+      "flex_flow": null,
+      "grid_area": null,
+      "grid_auto_columns": null,
+      "grid_auto_flow": null,
+      "grid_auto_rows": null,
+      "grid_column": null,
+      "grid_gap": null,
+      "grid_row": null,
+      "grid_template_areas": null,
+      "grid_template_columns": null,
+      "grid_template_rows": null,
+      "height": null,
+      "justify_content": null,
+      "justify_items": null,
+      "left": null,
+      "margin": null,
+      "max_height": null,
+      "max_width": null,
+      "min_height": null,
+      "min_width": null,
+      "object_fit": null,
+      "object_position": null,
+      "order": null,
+      "overflow": null,
+      "overflow_x": null,
+      "overflow_y": null,
+      "padding": null,
+      "right": null,
+      "top": null,
+      "visibility": null,
+      "width": null
+     }
+    },
+    "a1feeb02ecfa4a39962695389eef70b3": {
+     "model_module": "@jupyter-widgets/controls",
+     "model_name": "DescriptionStyleModel",
+     "model_module_version": "1.5.0",
+     "state": {
+      "_model_module": "@jupyter-widgets/controls",
+      "_model_module_version": "1.5.0",
+      "_model_name": "DescriptionStyleModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/base",
+      "_view_module_version": "1.2.0",
+      "_view_name": "StyleView",
+      "description_width": ""
+     }
+    },
+    "6f9a84657cf0496b9feef72405b998dc": {
+     "model_module": "@jupyter-widgets/controls",
+     "model_name": "HBoxModel",
+     "model_module_version": "1.5.0",
+     "state": {
+      "_dom_classes": [],
+      "_model_module": "@jupyter-widgets/controls",
+      "_model_module_version": "1.5.0",
+      "_model_name": "HBoxModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/controls",
+      "_view_module_version": "1.5.0",
+      "_view_name": "HBoxView",
+      "box_style": "",
+      "children": [
+       "IPY_MODEL_9404e0b324fd43ccbfde64783b63e607",
+       "IPY_MODEL_3f9506a054a64934a4751c2382a9c86d",
+       "IPY_MODEL_44052577faf240ca811c46006ef2bacc"
+      ],
+      "layout": "IPY_MODEL_68386d106f224413b45eeb4972204d62"
+     }
+    },
+    "9404e0b324fd43ccbfde64783b63e607": {
+     "model_module": "@jupyter-widgets/controls",
+     "model_name": "HTMLModel",
+     "model_module_version": "1.5.0",
+     "state": {
+      "_dom_classes": [],
+      "_model_module": "@jupyter-widgets/controls",
+      "_model_module_version": "1.5.0",
+      "_model_name": "HTMLModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/controls",
+      "_view_module_version": "1.5.0",
+      "_view_name": "HTMLView",
+      "description": "",
+      "description_tooltip": null,
+      "layout": "IPY_MODEL_975e3224ee434ee99562b8aee14b3a98",
+      "placeholder": "\u200b",
+      "style": "IPY_MODEL_7a66f1ce94794469a9f5d24901476ac4",
+      "value": "Testing:\u2007100%"
+     }
+    },
+    "3f9506a054a64934a4751c2382a9c86d": {
+     "model_module": "@jupyter-widgets/controls",
+     "model_name": "FloatProgressModel",
+     "model_module_version": "1.5.0",
+     "state": {
+      "_dom_classes": [],
+      "_model_module": "@jupyter-widgets/controls",
+      "_model_module_version": "1.5.0",
+      "_model_name": "FloatProgressModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/controls",
+      "_view_module_version": "1.5.0",
+      "_view_name": "ProgressView",
+      "bar_style": "success",
+      "description": "",
+      "description_tooltip": null,
+      "layout": "IPY_MODEL_e4f72d51fe414a779e2d24886752fe35",
+      "max": 131,
+      "min": 0,
+      "orientation": "horizontal",
+      "style": "IPY_MODEL_aa525b05caf743fcbeb70cc6dcabff64",
+      "value": 131
+     }
+    },
+    "44052577faf240ca811c46006ef2bacc": {
+     "model_module": "@jupyter-widgets/controls",
+     "model_name": "HTMLModel",
+     "model_module_version": "1.5.0",
+     "state": {
+      "_dom_classes": [],
+      "_model_module": "@jupyter-widgets/controls",
+      "_model_module_version": "1.5.0",
+      "_model_name": "HTMLModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/controls",
+      "_view_module_version": "1.5.0",
+      "_view_name": "HTMLView",
+      "description": "",
+      "description_tooltip": null,
+      "layout": "IPY_MODEL_56deb560f03d4b2eb8531d29b52d2258",
+      "placeholder": "\u200b",
+      "style": "IPY_MODEL_14fbde23f9f34608816831bca50caf3e",
+      "value": "\u2007131/131\u2007[02:57&lt;00:00,\u2007\u20071.11s/it]"
+     }
+    },
+    "68386d106f224413b45eeb4972204d62": {
+     "model_module": "@jupyter-widgets/base",
+     "model_name": "LayoutModel",
+     "model_module_version": "1.2.0",
+     "state": {
+      "_model_module": "@jupyter-widgets/base",
+      "_model_module_version": "1.2.0",
+      "_model_name": "LayoutModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/base",
+      "_view_module_version": "1.2.0",
+      "_view_name": "LayoutView",
+      "align_content": null,
+      "align_items": null,
+      "align_self": null,
+      "border": null,
+      "bottom": null,
+      "display": null,
+      "flex": null,
+      "flex_flow": null,
+      "grid_area": null,
+      "grid_auto_columns": null,
+      "grid_auto_flow": null,
+      "grid_auto_rows": null,
+      "grid_column": null,
+      "grid_gap": null,
+      "grid_row": null,
+      "grid_template_areas": null,
+      "grid_template_columns": null,
+      "grid_template_rows": null,
+      "height": null,
+      "justify_content": null,
+      "justify_items": null,
+      "left": null,
+      "margin": null,
+      "max_height": null,
+      "max_width": null,
+      "min_height": null,
+      "min_width": null,
+      "object_fit": null,
+      "object_position": null,
+      "order": null,
+      "overflow": null,
+      "overflow_x": null,
+      "overflow_y": null,
+      "padding": null,
+      "right": null,
+      "top": null,
+      "visibility": null,
+      "width": null
+     }
+    },
+    "975e3224ee434ee99562b8aee14b3a98": {
+     "model_module": "@jupyter-widgets/base",
+     "model_name": "LayoutModel",
+     "model_module_version": "1.2.0",
+     "state": {
+      "_model_module": "@jupyter-widgets/base",
+      "_model_module_version": "1.2.0",
+      "_model_name": "LayoutModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/base",
+      "_view_module_version": "1.2.0",
+      "_view_name": "LayoutView",
+      "align_content": null,
+      "align_items": null,
+      "align_self": null,
+      "border": null,
+      "bottom": null,
+      "display": null,
+      "flex": null,
+      "flex_flow": null,
+      "grid_area": null,
+      "grid_auto_columns": null,
+      "grid_auto_flow": null,
+      "grid_auto_rows": null,
+      "grid_column": null,
+      "grid_gap": null,
+      "grid_row": null,
+      "grid_template_areas": null,
+      "grid_template_columns": null,
+      "grid_template_rows": null,
+      "height": null,
+      "justify_content": null,
+      "justify_items": null,
+      "left": null,
+      "margin": null,
+      "max_height": null,
+      "max_width": null,
+      "min_height": null,
+      "min_width": null,
+      "object_fit": null,
+      "object_position": null,
+      "order": null,
+      "overflow": null,
+      "overflow_x": null,
+      "overflow_y": null,
+      "padding": null,
+      "right": null,
+      "top": null,
+      "visibility": null,
+      "width": null
+     }
+    },
+    "7a66f1ce94794469a9f5d24901476ac4": {
+     "model_module": "@jupyter-widgets/controls",
+     "model_name": "DescriptionStyleModel",
+     "model_module_version": "1.5.0",
+     "state": {
+      "_model_module": "@jupyter-widgets/controls",
+      "_model_module_version": "1.5.0",
+      "_model_name": "DescriptionStyleModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/base",
+      "_view_module_version": "1.2.0",
+      "_view_name": "StyleView",
+      "description_width": ""
+     }
+    },
+    "e4f72d51fe414a779e2d24886752fe35": {
+     "model_module": "@jupyter-widgets/base",
+     "model_name": "LayoutModel",
+     "model_module_version": "1.2.0",
+     "state": {
+      "_model_module": "@jupyter-widgets/base",
+      "_model_module_version": "1.2.0",
+      "_model_name": "LayoutModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/base",
+      "_view_module_version": "1.2.0",
+      "_view_name": "LayoutView",
+      "align_content": null,
+      "align_items": null,
+      "align_self": null,
+      "border": null,
+      "bottom": null,
+      "display": null,
+      "flex": null,
+      "flex_flow": null,
+      "grid_area": null,
+      "grid_auto_columns": null,
+      "grid_auto_flow": null,
+      "grid_auto_rows": null,
+      "grid_column": null,
+      "grid_gap": null,
+      "grid_row": null,
+      "grid_template_areas": null,
+      "grid_template_columns": null,
+      "grid_template_rows": null,
+      "height": null,
+      "justify_content": null,
+      "justify_items": null,
+      "left": null,
+      "margin": null,
+      "max_height": null,
+      "max_width": null,
+      "min_height": null,
+      "min_width": null,
+      "object_fit": null,
+      "object_position": null,
+      "order": null,
+      "overflow": null,
+      "overflow_x": null,
+      "overflow_y": null,
+      "padding": null,
+      "right": null,
+      "top": null,
+      "visibility": null,
+      "width": null
+     }
+    },
+    "aa525b05caf743fcbeb70cc6dcabff64": {
+     "model_module": "@jupyter-widgets/controls",
+     "model_name": "ProgressStyleModel",
+     "model_module_version": "1.5.0",
+     "state": {
+      "_model_module": "@jupyter-widgets/controls",
+      "_model_module_version": "1.5.0",
+      "_model_name": "ProgressStyleModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/base",
+      "_view_module_version": "1.2.0",
+      "_view_name": "StyleView",
+      "bar_color": null,
+      "description_width": ""
+     }
+    },
+    "56deb560f03d4b2eb8531d29b52d2258": {
+     "model_module": "@jupyter-widgets/base",
+     "model_name": "LayoutModel",
+     "model_module_version": "1.2.0",
+     "state": {
+      "_model_module": "@jupyter-widgets/base",
+      "_model_module_version": "1.2.0",
+      "_model_name": "LayoutModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/base",
+      "_view_module_version": "1.2.0",
+      "_view_name": "LayoutView",
+      "align_content": null,
+      "align_items": null,
+      "align_self": null,
+      "border": null,
+      "bottom": null,
+      "display": null,
+      "flex": null,
+      "flex_flow": null,
+      "grid_area": null,
+      "grid_auto_columns": null,
+      "grid_auto_flow": null,
+      "grid_auto_rows": null,
+      "grid_column": null,
+      "grid_gap": null,
+      "grid_row": null,
+      "grid_template_areas": null,
+      "grid_template_columns": null,
+      "grid_template_rows": null,
+      "height": null,
+      "justify_content": null,
+      "justify_items": null,
+      "left": null,
+      "margin": null,
+      "max_height": null,
+      "max_width": null,
+      "min_height": null,
+      "min_width": null,
+      "object_fit": null,
+      "object_position": null,
+      "order": null,
+      "overflow": null,
+      "overflow_x": null,
+      "overflow_y": null,
+      "padding": null,
+      "right": null,
+      "top": null,
+      "visibility": null,
+      "width": null
+     }
+    },
+    "14fbde23f9f34608816831bca50caf3e": {
+     "model_module": "@jupyter-widgets/controls",
+     "model_name": "DescriptionStyleModel",
+     "model_module_version": "1.5.0",
+     "state": {
+      "_model_module": "@jupyter-widgets/controls",
+      "_model_module_version": "1.5.0",
+      "_model_name": "DescriptionStyleModel",
+      "_view_count": null,
+      "_view_module": "@jupyter-widgets/base",
+      "_view_module_version": "1.2.0",
+      "_view_name": "StyleView",
+      "description_width": ""
+     }
+    }
+   }
+  }
+ },
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "metadata": {
+    "id": "v6guyUh09vHG"
+   },
+   "source": [
+    "# Deepfake Detection \u2014 TimeSformer v3 (Identity-Based Split + 6-Fix Patch)\n",
+    "**Fixes applied:** Identity-based split \u00b7 optimal threshold \u00b7 train-split class weights \u00b7 freeze_layers=6 \u00b7 augmentation \u00b7 real-prec checkpoint \u00b7 test split size\n",
+    "\n",
+    "\u26a0\ufe0f **First:** Runtime \u2192 Change runtime type \u2192 T4 GPU \u2192 Save"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "metadata": {
+    "colab": {
+     "base_uri": "https://localhost:8080/"
+    },
+    "id": "K-auLpwo9vHM",
+    "outputId": "848ee0f5-be43-443e-f0aa-77bc5f907205"
+   },
+   "outputs": [
+    {
+     "output_type": "stream",
+     "name": "stdout",
+     "text": [
+      "Mounted at /content/drive\n",
+      "Unzipping dataset...\n",
+      "Unzip complete.\n",
+      "\n",
+      "Checking structure:\n",
+      "  real: 882 videos\n",
+      "  fake: 5638 videos\n",
+      "\n",
+      "Sample video \"00099\" has 8 frames\n",
+      "Frame names: ['frame_000.png', 'frame_001.png', 'frame_002.png'] ...\n"
+     ]
+    }
+   ],
+   "source": [
+    "\n",
+    "from google.colab import drive\n",
+    "drive.mount('/content/drive')\n",
+    "\n",
+    "import zipfile, os\n",
+    "\n",
+    "zip_path   = '/content/drive/MyDrive/dataset/Processed_Faces.zip'\n",
+    "extract_to = '/content/'\n",
+    "\n",
+    "if not os.path.exists('/content/Processed_Faces'):\n",
+    "    print('Unzipping dataset...')\n",
+    "    with zipfile.ZipFile(zip_path, 'r') as z:\n",
+    "        z.extractall(extract_to)\n",
+    "    print('Unzip complete.')\n",
+    "else:\n",
+    "    print('Dataset already extracted, skipping unzip.')\n",
+    "\n",
+    "print('\\nChecking structure:')\n",
+    "for label in ['real', 'fake']:\n",
+    "    path  = f'/content/Processed_Faces/{label}'\n",
+    "    count = len(os.listdir(path)) if os.path.exists(path) else 0\n",
+    "    print(f'  {label}: {count} videos')\n",
+    "\n",
+    "sample_label_dir = '/content/Processed_Faces/real'\n",
+    "sample_vid       = os.listdir(sample_label_dir)[0]\n",
+    "sample_frames    = os.listdir(os.path.join(sample_label_dir, sample_vid))\n",
+    "print(f'\\nSample video \"{sample_vid}\" has {len(sample_frames)} frames')\n",
+    "print(f'Frame names: {sorted(sample_frames)[:3]} ...')"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "metadata": {
+    "id": "n3uDD7MM9vHQ",
+    "colab": {
+     "base_uri": "https://localhost:8080/"
+    },
+    "outputId": "534d0d2f-9f17-433f-bc79-0ebb6bc3e7ae"
+   },
+   "outputs": [
+    {
+     "output_type": "stream",
+     "name": "stdout",
+     "text": [
+      "PyTorch      : 2.11.0+cu128\n",
+      "CUDA         : True\n",
+      "GPU          : Tesla T4\n",
+      "VRAM         : 15.6 GB\n",
+      "Transformers : 5.9.0\n"
+     ]
+    }
+   ],
+   "source": [
+    "# CELL 2 \u2014 Install dependencies and verify GPU\n",
+    "import subprocess\n",
+    "subprocess.run(['pip', 'install', 'transformers', 'accelerate',\n",
+    "                'av', 'scikit-learn', 'seaborn', '-q'])\n",
+    "\n",
+    "import torch\n",
+    "print(f'PyTorch      : {torch.__version__}')\n",
+    "print(f'CUDA         : {torch.cuda.is_available()}')\n",
+    "if torch.cuda.is_available():\n",
+    "    print(f'GPU          : {torch.cuda.get_device_name(0)}')\n",
+    "    print(f'VRAM         : {torch.cuda.get_device_properties(0).total_memory/1e9:.1f} GB')\n",
+    "else:\n",
+    "    print('NO GPU \u2014 go to Runtime > Change runtime type > T4 GPU')\n",
+    "\n",
+    "import transformers\n",
+    "print(f'Transformers : {transformers.__version__}')"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "metadata": {
+    "id": "qUlcEitg9vHR",
+    "colab": {
+     "base_uri": "https://localhost:8080/"
+    },
+    "outputId": "59311030-8098-40ae-9299-3ae9376ec99b"
+   },
+   "outputs": [
+    {
+     "output_type": "stream",
+     "name": "stdout",
+     "text": [
+      "Data dir  : /content/Processed_Faces\n",
+      "Save dir  : /content/drive/MyDrive/deepfake_model_v3\n",
+      "Batch     : 8  |  Epochs: 15  |  LR: 2e-05\n",
+      "All paths verified OK.\n"
+     ]
+    }
+   ],
+   "source": [
+    "# CELL 3 \u2014 Configuration\n",
+    "import os\n",
+    "\n",
+    "DATA_DIR  = '/content/Processed_Faces'\n",
+    "SAVE_DIR  = '/content/drive/MyDrive/deepfake_model_v3'\n",
+    "os.makedirs(SAVE_DIR, exist_ok=True)\n",
+    "\n",
+    "MODEL_NAME    = 'facebook/timesformer-base-finetuned-k400'\n",
+    "NUM_FRAMES    = 8\n",
+    "FRAME_SIZE    = 224\n",
+    "NUM_CLASSES   = 2\n",
+    "\n",
+    "BATCH_SIZE    = 8\n",
+    "EPOCHS        = 15\n",
+    "LEARNING_RATE = 2e-5\n",
+    "WEIGHT_DECAY  = 1e-4\n",
+    "VAL_SPLIT     = 0.10   # smaller val is fine since we only use it for early stopping\n",
+    "TEST_SPLIT    = 0.15   # larger test gives more reliable precision estimates\n",
+    "SEED          = 42\n",
+    "NUM_WORKERS   = 2\n",
+    "\n",
+    "assert os.path.exists(DATA_DIR), f'DATA_DIR not found: {DATA_DIR}'\n",
+    "assert os.path.exists(os.path.join(DATA_DIR, 'real')), 'real/ folder missing'\n",
+    "assert os.path.exists(os.path.join(DATA_DIR, 'fake')), 'fake/ folder missing'\n",
+    "\n",
+    "print(f'Data dir  : {DATA_DIR}')\n",
+    "print(f'Save dir  : {SAVE_DIR}')\n",
+    "print(f'Batch     : {BATCH_SIZE}  |  Epochs: {EPOCHS}  |  LR: {LEARNING_RATE}')\n",
+    "print('All paths verified OK.')"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "metadata": {
+    "id": "bc5-3D-g9vHT",
+    "colab": {
+     "base_uri": "https://localhost:8080/"
+    },
+    "outputId": "899adbe6-fcae-4294-d475-9a5761356444"
+   },
+   "outputs": [
+    {
+     "output_type": "stream",
+     "name": "stdout",
+     "text": [
+      "Device: cuda\n"
+     ]
+    }
+   ],
+   "source": [
+    "# CELL 4 \u2014 Imports and reproducibility\n",
+    "import os, random, numpy as np\n",
+    "import torch, torch.nn as nn\n",
+    "from torch.utils.data import Dataset, DataLoader, Subset\n",
+    "from torchvision import transforms\n",
+    "from PIL import Image\n",
+    "from collections import defaultdict\n",
+    "from transformers import TimesformerModel, TimesformerConfig\n",
+    "from torch.optim import AdamW\n",
+    "from torch.optim.lr_scheduler import CosineAnnealingLR\n",
+    "from tqdm.notebook import tqdm\n",
+    "from sklearn.metrics import (accuracy_score, roc_auc_score,\n",
+    "                              classification_report, confusion_matrix)\n",
+    "import matplotlib.pyplot as plt\n",
+    "import seaborn as sns\n",
+    "import warnings\n",
+    "warnings.filterwarnings('ignore')\n",
+    "\n",
+    "def set_seed(seed):\n",
+    "    random.seed(seed)\n",
+    "    np.random.seed(seed)\n",
+    "    torch.manual_seed(seed)\n",
+    "    torch.cuda.manual_seed_all(seed)\n",
+    "    torch.backends.cudnn.deterministic = True\n",
+    "    torch.backends.cudnn.benchmark     = False\n",
+    "\n",
+    "set_seed(SEED)\n",
+    "device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')\n",
+    "print(f'Device: {device}')"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "metadata": {
+    "id": "MkdvEH9A9vHV",
+    "colab": {
+     "base_uri": "https://localhost:8080/"
+    },
+    "outputId": "ae859d4f-2f49-4a6c-d0d2-070df770454d"
+   },
+   "outputs": [
+    {
+     "output_type": "stream",
+     "name": "stdout",
+     "text": [
+      "  real: 881  fake: 5638  total: 6519\n",
+      "  Class ratio fake:real = 6.4:1\n",
+      "\n",
+      "Sample tensor shape: torch.Size([8, 3, 224, 224])\n",
+      "Sample label       : 0\n"
+     ]
+    }
+   ],
+   "source": [
+    "# CELL 5 \u2014 Dataset class\n",
+    "# FIX: augment flag stored as plain attribute, transform rebuilt explicitly\n",
+    "# (avoids property setter / __init__ ordering bug in previous version)\n",
+    "\n",
+    "class DeepfakeDataset(Dataset):\n",
+    "    NORMALIZE = transforms.Normalize(\n",
+    "        mean=[0.485, 0.456, 0.406],\n",
+    "        std =[0.229, 0.224, 0.225]\n",
+    "    )\n",
+    "\n",
+    "    def __init__(self, data_dir, num_frames, frame_size, augment=False):\n",
+    "        self.num_frames = num_frames\n",
+    "        self.frame_size = frame_size\n",
+    "        self._augment   = augment   # store as private, set via set_augment()\n",
+    "        self.samples    = []\n",
+    "        self._build_transform()     # build once after all attrs are set\n",
+    "\n",
+    "        for label_name, label_idx in {'real': 0, 'fake': 1}.items():\n",
+    "            label_dir = os.path.join(data_dir, label_name)\n",
+    "            if not os.path.exists(label_dir):\n",
+    "                print(f'WARNING: {label_dir} not found')\n",
+    "                continue\n",
+    "            for video_name in sorted(os.listdir(label_dir)):\n",
+    "                video_dir = os.path.join(label_dir, video_name)\n",
+    "                if not os.path.isdir(video_dir):\n",
+    "                    continue\n",
+    "                frames = sorted([f for f in os.listdir(video_dir)\n",
+    "                                  if f.endswith('.png')])\n",
+    "                if len(frames) == num_frames:\n",
+    "                    self.samples.append((video_dir, label_idx))\n",
+    "\n",
+    "        self.n_real = sum(1 for _, l in self.samples if l == 0)\n",
+    "        self.n_fake = sum(1 for _, l in self.samples if l == 1)\n",
+    "        print(f'  real: {self.n_real}  fake: {self.n_fake}  total: {len(self.samples)}')\n",
+    "\n",
+    "        if self.n_real > 0:\n",
+    "            ratio = self.n_fake / self.n_real\n",
+    "            print(f'  Class ratio fake:real = {ratio:.1f}:1')\n",
+    "\n",
+    "    def set_augment(self, value: bool):\n",
+    "        \"\"\"Call this to toggle augmentation \u2014 rebuilds transform safely.\"\"\"\n",
+    "        self._augment = value\n",
+    "        self._build_transform()\n",
+    "\n",
+    "    def _build_transform(self):\n",
+    "        ops = [transforms.Resize((self.frame_size, self.frame_size))]\n",
+    "        if self._augment:\n",
+    "            ops += [\n",
+    "                transforms.RandomHorizontalFlip(p=0.5),\n",
+    "                transforms.ColorJitter(brightness=0.3, contrast=0.3,\n",
+    "                                        saturation=0.2, hue=0.05),\n",
+    "                transforms.RandomResizedCrop(self.frame_size,\n",
+    "                                              scale=(0.85, 1.0),\n",
+    "                                              ratio=(0.95, 1.05)),\n",
+    "                transforms.RandomGrayscale(p=0.05),          # ISSUE 4 FIX: improves real-video generalization\n",
+    "                transforms.GaussianBlur(kernel_size=3, sigma=(0.1, 1.5)),  # ISSUE 4 FIX: simulates compression blur\n",
+    "            ]\n",
+    "        ops += [transforms.ToTensor(), self.NORMALIZE]\n",
+    "        self.transform = transforms.Compose(ops)\n",
+    "\n",
+    "    def __len__(self):\n",
+    "        return len(self.samples)\n",
+    "\n",
+    "    def __getitem__(self, idx):\n",
+    "        video_dir, label = self.samples[idx]\n",
+    "        frame_files = sorted([f for f in os.listdir(video_dir)\n",
+    "                               if f.endswith('.png')])\n",
+    "        frames = []\n",
+    "        for fname in frame_files[:self.num_frames]:\n",
+    "            img = Image.open(os.path.join(video_dir, fname)).convert('RGB')\n",
+    "            frames.append(self.transform(img))\n",
+    "        return torch.stack(frames, dim=0), label\n",
+    "\n",
+    "\n",
+    "dataset = DeepfakeDataset(DATA_DIR, NUM_FRAMES, FRAME_SIZE)\n",
+    "print(f'\\nSample tensor shape: {dataset[0][0].shape}')  # expect (8, 3, 224, 224)\n",
+    "print(f'Sample label       : {dataset[0][1]}')           # 0=real, 1=fake"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "source": [
+    "import os\n",
+    "\n",
+    "processed_dir = '/content/Processed_Faces'\n",
+    "\n",
+    "for label in ['real', 'fake']:\n",
+    "    label_dir  = os.path.join(processed_dir, label)\n",
+    "    all_dirs   = [d for d in os.listdir(label_dir)\n",
+    "                  if os.path.isdir(os.path.join(label_dir, d))]\n",
+    "\n",
+    "    counts = {}\n",
+    "    for d in all_dirs:\n",
+    "        n = len(os.listdir(os.path.join(label_dir, d)))\n",
+    "        counts[n] = counts.get(n, 0) + 1\n",
+    "\n",
+    "    print(f'\\n[{label.upper()}] \u2014 {len(all_dirs)} total folders')\n",
+    "    for n_frames in sorted(counts.keys()):\n",
+    "        flag = '\u2705' if n_frames == 8 else '\u274c'\n",
+    "        print(f'  {flag} {counts[n_frames]:4d} videos with {n_frames} frames')"
+   ],
+   "metadata": {
+    "colab": {
+     "base_uri": "https://localhost:8080/"
+    },
+    "id": "Ws2pCNMMDogi",
+    "outputId": "204d4e7c-323a-42cd-a91f-beb246e60f9a"
+   },
+   "execution_count": null,
+   "outputs": [
+    {
+     "output_type": "stream",
+     "name": "stdout",
+     "text": [
+      "\n",
+      "[REAL] \u2014 882 total folders\n",
+      "  \u274c    1 videos with 0 frames\n",
+      "  \u2705  881 videos with 8 frames\n",
+      "\n",
+      "[FAKE] \u2014 5638 total folders\n",
+      "  \u2705 5638 videos with 8 frames\n"
+     ]
+    }
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "metadata": {
+    "id": "OvothqcP9vHX",
+    "colab": {
+     "base_uri": "https://localhost:8080/"
+    },
+    "outputId": "414c2d7f-00f1-436f-f83f-e0a73ee26be2"
+   },
+   "outputs": [
+    {
+     "output_type": "stream",
+     "name": "stdout",
+     "text": [
+      "Identities \u2014 train:270  val:35  test:53\n",
+      "Train  \u2014 real:643  fake:3845  total:4488\n",
+      "Val    \u2014 real:94   fake:894   total:988\n",
+      "Test   \u2014 real:144  fake:899  total:1043\n",
+      "\n",
+      "Data loaders ready.\n"
+     ]
+    }
+   ],
+   "source": [
+    "# CELL 6 \u2014 Identity-based split (prevents data leakage)\n\ndef split_by_identity(dataset, val_split=0.10, test_split=0.15, seed=42):\n    identity_groups = defaultdict(list)\n\n    for idx, (video_dir, label) in enumerate(dataset.samples):\n        video_name = os.path.basename(video_dir)\n        identity   = video_name.split('_')[0]\n        identity_groups[identity].append(idx)\n\n    identities = list(identity_groups.keys())\n    random.Random(seed).shuffle(identities)\n\n    total_ids = len(identities)\n    n_test    = max(1, int(total_ids * test_split))\n    n_val     = max(1, int(total_ids * val_split))\n\n    test_ids  = identities[:n_test]\n    val_ids   = identities[n_test : n_test + n_val]\n    train_ids = identities[n_test + n_val:]\n\n    def collect(id_list):\n        indices = []\n        for iid in id_list:\n            indices.extend(identity_groups[iid])\n        return indices\n\n    train_ds = Subset(dataset, collect(train_ids))\n    val_ds   = Subset(dataset, collect(val_ids))\n    test_ds  = Subset(dataset, collect(test_ids))\n\n    def class_counts(subset):\n        labels = [dataset.samples[i][1] for i in subset.indices]\n        return sum(1 for l in labels if l == 0), sum(1 for l in labels if l == 1)\n\n    tr_r, tr_f = class_counts(train_ds)\n    v_r,  v_f  = class_counts(val_ds)\n    te_r, te_f = class_counts(test_ds)\n\n    print(f'Identities \u2014 train:{len(train_ids)}  val:{len(val_ids)}  test:{len(test_ids)}')\n    print(f'Train  \u2014 real:{tr_r}  fake:{tr_f}  total:{len(train_ds)}')\n    print(f'Val    \u2014 real:{v_r}   fake:{v_f}   total:{len(val_ds)}')\n    print(f'Test   \u2014 real:{te_r}  fake:{te_f}  total:{len(test_ds)}')\n\n    for split_name, r, f in [('Train', tr_r, tr_f), ('Val', v_r, v_f), ('Test', te_r, te_f)]:\n        if r == 0 or f == 0:\n            print(f'WARNING: {split_name} has only one class \u2014 adjust split ratios!')\n\n    return train_ds, val_ds, test_ds\n\n\ntrain_ds, val_ds, test_ds = split_by_identity(\n    dataset, val_split=VAL_SPLIT, test_split=TEST_SPLIT, seed=SEED\n)\n\n# FIX: use set_augment() instead of property setter\ndataset.set_augment(False)  # disabled by default; run_epoch enables it for train\n\n# FIX: removed persistent_workers to avoid BrokenPipeError on Colab free tier\ntrain_loader = DataLoader(train_ds, batch_size=BATCH_SIZE, shuffle=True,\n                           num_workers=NUM_WORKERS, pin_memory=True)\nval_loader   = DataLoader(val_ds,   batch_size=BATCH_SIZE, shuffle=False,\n                           num_workers=NUM_WORKERS, pin_memory=True)\ntest_loader  = DataLoader(test_ds,  batch_size=BATCH_SIZE, shuffle=False,\n                           num_workers=NUM_WORKERS, pin_memory=True)\n\nprint('\\nData loaders ready.')"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "metadata": {
+    "id": "p3iozt0l9vHY",
+    "colab": {
+     "base_uri": "https://localhost:8080/",
+     "height": 347,
+     "referenced_widgets": [
+      "b3b32ad2daa94db59de8ff3d5db82205",
+      "2d5c36f1b9cb4fffb1165e907e70c361",
+      "414a0c12e99a44188ea40090d56fe741",
+      "3b7159430b7e43a7a0124b3401e0b22a",
+      "f1dd22448868412ca244b93c79637561",
+      "17dd01d81b1048e9bfe11d9c3e600610",
+      "3d7735ed6bc54c87b5a62d8322fa1f45",
+      "031489b4397f400eb31633676ccef046",
+      "e87d73769e5744c681dd0ecdc190f793",
+      "518cfe19351f4f30b5b29a2e5f6007ff",
+      "a04087217f7c4de9b32195e892c7670a"
+     ]
+    },
+    "outputId": "796dc395-7d11-4159-c46e-7c6bf73a577d"
+   },
+   "outputs": [
+    {
+     "output_type": "stream",
+     "name": "stdout",
+     "text": [
+      "Loading facebook/timesformer-base-finetuned-k400...\n"
+     ]
+    },
+    {
+     "output_type": "display_data",
+     "data": {
+      "text/plain": [
+       "Loading weights:   0%|          | 0/247 [00:00<?, ?it/s]"
+      ],
+      "application/vnd.jupyter.widget-view+json": {
+       "version_major": 2,
+       "version_minor": 0,
+       "model_id": "b3b32ad2daa94db59de8ff3d5db82205"
+      }
+     },
+     "metadata": {}
+    },
+    {
+     "output_type": "stream",
+     "name": "stderr",
+     "text": [
+      "[transformers] \u001b[1mTimesformerModel LOAD REPORT\u001b[0m from: facebook/timesformer-base-finetuned-k400\n",
+      "Key               | Status     |  | \n",
+      "------------------+------------+--+-\n",
+      "classifier.bias   | UNEXPECTED |  | \n",
+      "classifier.weight | UNEXPECTED |  | \n",
+      "\n",
+      "Notes:\n",
+      "- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"
+     ]
+    },
+    {
+     "output_type": "stream",
+     "name": "stdout",
+     "text": [
+      "Backbone \u2014 trainable: 61,004,544  frozen: 60,254,208\n",
+      "\n",
+      "Total params     : 121,457,666\n",
+      "Trainable params : 61,203,458\n",
+      "\n",
+      "Verifying forward pass...\n",
+      "Output shape: torch.Size([1, 2])\n"
+     ]
+    }
+   ],
+   "source": [
+    "# CELL 7 \u2014 Model definition\nclass DeepfakeTimeSformer(nn.Module):\n    def __init__(self, model_name, num_classes, num_frames, freeze_layers=6):\n        super().__init__()\n        print(f'Loading {model_name}...')\n        config            = TimesformerConfig.from_pretrained(model_name)\n        config.num_frames = num_frames\n        self.backbone     = TimesformerModel.from_pretrained(\n            model_name, config=config, ignore_mismatched_sizes=True\n        )\n        hidden_size = config.hidden_size  # 768\n\n        for i, layer in enumerate(self.backbone.encoder.layer):\n            if i < freeze_layers:\n                for param in layer.parameters():\n                    param.requires_grad = False\n\n        trainable = sum(p.numel() for p in self.backbone.parameters() if p.requires_grad)\n        frozen    = sum(p.numel() for p in self.backbone.parameters() if not p.requires_grad)\n        print(f'Backbone \u2014 trainable: {trainable:,}  frozen: {frozen:,}')\n\n        self.classifier = nn.Sequential(\n            nn.LayerNorm(hidden_size),\n            nn.Dropout(p=0.5),\n            nn.Linear(hidden_size, 256),\n            nn.GELU(),\n            nn.Dropout(p=0.3),\n            nn.Linear(256, num_classes)\n        )\n        nn.init.xavier_uniform_(self.classifier[2].weight)\n        nn.init.xavier_uniform_(self.classifier[5].weight)\n        nn.init.zeros_(self.classifier[2].bias)\n        nn.init.zeros_(self.classifier[5].bias)\n\n    def forward(self, x):\n        out       = self.backbone(pixel_values=x)\n        cls_token = out.last_hidden_state[:, 0]\n        return self.classifier(cls_token)\n\n\nmodel = DeepfakeTimeSformer(\n    MODEL_NAME, NUM_CLASSES, NUM_FRAMES, freeze_layers=6  # was 8; see Issue 3\n).to(device)\n\ntotal_p     = sum(p.numel() for p in model.parameters())\ntrainable_p = sum(p.numel() for p in model.parameters() if p.requires_grad)\nprint(f'\\nTotal params     : {total_p:,}')\nprint(f'Trainable params : {trainable_p:,}')\n\n# Verify forward pass before wasting training time\nprint('\\nVerifying forward pass...')\nwith torch.no_grad():\n    dummy = torch.randn(1, NUM_FRAMES, 3, FRAME_SIZE, FRAME_SIZE).to(device)\n    out   = model(dummy)\n    print(f'Output shape: {out.shape}')  # expect (1, 2)\ndel dummy, out\ntorch.cuda.empty_cache()"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "metadata": {
+    "id": "YXTkakuo9vHZ",
+    "colab": {
+     "base_uri": "https://localhost:8080/"
+    },
+    "outputId": "937701a2-0e39-4f71-c6c8-742d7711fedc"
+   },
+   "outputs": [
+    {
+     "output_type": "stream",
+     "name": "stdout",
+     "text": [
+      "Class weights (train split) \u2014 real: 3.490, fake: 0.584\n",
+      "  Train split counts  \u2014 real: 643, fake: 3845\n",
+      "Optimizer : AdamW  LR=2e-05  WD=0.0001\n",
+      "Scheduler : CosineAnnealingLR  T_max=15\n",
+      "AMP       : enabled\n"
+     ]
+    }
+   ],
+   "source": [
+    "# CELL 8 \u2014 Loss, optimizer, scheduler + AMP scaler\n\n# ISSUE 2 FIX: compute class weights from the TRAINING split, not the full dataset\n# (full dataset counts are skewed by test/val identity composition)\ntrain_labels_list = [dataset.samples[i][1] for i in train_ds.indices]\nn_real_train = sum(1 for l in train_labels_list if l == 0)\nn_fake_train = sum(1 for l in train_labels_list if l == 1)\ntotal_train  = n_real_train + n_fake_train\nreal_w       = total_train / (2 * n_real_train)\nfake_w       = total_train / (2 * n_fake_train)\nprint(f'Class weights (train split) \u2014 real: {real_w:.3f}, fake: {fake_w:.3f}')\nprint(f'  Train split counts  \u2014 real: {n_real_train}, fake: {n_fake_train}')\n\nclass_weights = torch.tensor([real_w, fake_w], dtype=torch.float32).to(device)\ncriterion     = nn.CrossEntropyLoss(weight=class_weights)\n\noptimizer = AdamW(\n    filter(lambda p: p.requires_grad, model.parameters()),\n    lr=LEARNING_RATE, weight_decay=WEIGHT_DECAY\n)\n\nscheduler = CosineAnnealingLR(optimizer, T_max=EPOCHS, eta_min=1e-7)\n\n# AMP GradScaler\n# Runs the forward pass in float16 and backward in float32.\n# Cuts VRAM usage ~50% \u2014 prevents fragmentation crashes mid-training.\n# Automatically disabled on CPU (no-op), so code stays portable.\nscaler = torch.amp.GradScaler(\"cuda\", enabled=torch.cuda.is_available())\n\nprint(f'Optimizer : AdamW  LR={LEARNING_RATE}  WD={WEIGHT_DECAY}')\nprint(f'Scheduler : CosineAnnealingLR  T_max={EPOCHS}')\nprint(f'AMP       : {\"enabled\" if torch.cuda.is_available() else \"disabled (CPU)\"}')\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "metadata": {
+    "id": "mejfCJHN9vHb",
+    "colab": {
+     "base_uri": "https://localhost:8080/"
+    },
+    "outputId": "a2c30ad4-d491-40af-a75f-101c0e00d381"
+   },
+   "outputs": [
+    {
+     "output_type": "stream",
+     "name": "stdout",
+     "text": [
+      "Helpers ready.\n"
+     ]
+    }
+   ],
+   "source": [
+    "# CELL 9 \u2014 Training helpers (with AMP autocast)\nfrom sklearn.metrics import precision_score  # moved here from inside training loop\n\ndef run_epoch(model, loader, criterion, optimizer=None, phase='train', scaler=None):\n    is_train = optimizer is not None\n    model.train() if is_train else model.eval()\n    dataset.set_augment(is_train)\n\n    total_loss = 0.0\n    all_preds, all_labels, all_probs = [], [], []\n\n    grad_ctx = torch.enable_grad() if is_train else torch.no_grad()\n    with grad_ctx:\n        for videos, labels in tqdm(loader, desc=f'  {phase}', leave=False):\n            videos = videos.to(device, non_blocking=True)\n            labels = labels.to(device, non_blocking=True)\n\n            # autocast: forward pass runs in float16 on GPU, float32 on CPU\n            # This is where the VRAM saving happens \u2014 activations stored at half precision\n            with torch.amp.autocast(\"cuda\", enabled=torch.cuda.is_available()):\n                logits = model(videos)\n                loss   = criterion(logits, labels)\n\n            if is_train:\n                optimizer.zero_grad()\n\n                if scaler is not None:\n                    # scaler.scale: multiplies loss by a scale factor before backward\n                    # prevents float16 gradients from underflowing to zero\n                    scaler.scale(loss).backward()\n\n                    # scaler.unscale_: converts gradients back to float32 before clipping\n                    # gradient clipping MUST happen after unscale and before scaler.step\n                    scaler.unscale_(optimizer)\n                    torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)\n\n                    # scaler.step: skips the update if gradients contain inf/nan\n                    # (which can happen in float16) \u2014 prevents corrupt weight updates\n                    scaler.step(optimizer)\n\n                    # scaler.update: adjusts the scale factor for the next iteration\n                    scaler.update()\n                else:\n                    # CPU fallback \u2014 standard backward\n                    loss.backward()\n                    torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)\n                    optimizer.step()\n\n            # cast logits back to float32 for metrics (autocast may leave them in float16)\n            probs = torch.softmax(logits.float(), dim=1)[:, 1]\n            preds = logits.float().argmax(dim=1)\n            total_loss += loss.item() * len(labels)\n            all_preds.extend(preds.cpu().numpy())\n            all_labels.extend(labels.cpu().numpy())\n            all_probs.extend(probs.detach().cpu().numpy())\n\n    avg_loss = total_loss / len(loader.dataset)\n    acc      = accuracy_score(all_labels, all_preds)\n    try:\n        auc = roc_auc_score(all_labels, all_probs)\n    except ValueError:\n        auc = 0.0\n    return avg_loss, acc, auc, all_preds, all_labels  # ISSUE 5 FIX: expose preds for real-precision checkpoint\n\n\ndef save_checkpoint(model, optimizer, scheduler, scaler, epoch, val_auc, path):\n    torch.save({\n        'epoch'        : epoch,\n        'model_state'  : model.state_dict(),\n        'optim_state'  : optimizer.state_dict(),\n        'sched_state'  : scheduler.state_dict(),\n        'scaler_state' : scaler.state_dict(),\n        'val_auc'      : val_auc,\n        # 'config' key lets the inference notebook rebuild the model without hardcoding values\n        'config'       : {\n            'model_name'    : MODEL_NAME,\n            'num_classes'   : NUM_CLASSES,\n            'num_frames'    : NUM_FRAMES,\n            'freeze_layers' : 6,\n        },\n    }, path)\n    print(f'  Checkpoint saved \u2014 epoch {epoch}, AUC {val_auc:.4f}')\n\n\nprint('Helpers ready.')\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "metadata": {
+    "id": "qQFxtAuT9vHc",
+    "colab": {
+     "base_uri": "https://localhost:8080/",
+     "height": 34
+    },
+    "outputId": "a1b136bd-798b-47eb-8585-25b73d815040"
+   },
+   "outputs": [
+    {
+     "output_type": "display_data",
+     "data": {
+      "text/plain": [
+       "<IPython.core.display.Javascript object>"
+      ],
+      "application/javascript": [
+       "\n",
+       "    setInterval(() => {\n",
+       "        document.querySelector(\"#top-toolbar > colab-connect-button\")\n",
+       "            .shadowRoot.querySelector(\"#connect\").click()\n",
+       "    }, 60000)\n"
+      ]
+     },
+     "metadata": {}
+    },
+    {
+     "output_type": "stream",
+     "name": "stdout",
+     "text": [
+      "Keep-alive active.\n"
+     ]
+    }
+   ],
+   "source": [
+    "# CELL 10 \u2014 Keep-alive (run BEFORE training cell)\n",
+    "from IPython.display import display, Javascript\n",
+    "display(Javascript('''\n",
+    "    setInterval(() => {\n",
+    "        document.querySelector(\"#top-toolbar > colab-connect-button\")\n",
+    "            .shadowRoot.querySelector(\"#connect\").click()\n",
+    "    }, 60000)\n",
+    "'''))\n",
+    "print('Keep-alive active.')"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "metadata": {
+    "id": "EKLSpkOx9vHe",
+    "colab": {
+     "base_uri": "https://localhost:8080/",
+     "height": 509,
+     "referenced_widgets": [
+      "9df3f6dbbf0a4e7a91268b9735f1a0a7",
+      "a09b18ae6b1842bb91752b0a5276d45c",
+      "ebb56abab34342ef86e8c144f5272b31",
+      "63685f86b520476d9a53dd33fc81888c",
+      "bcd362a105504b1793334a149a963db2",
+      "d1bf9ddf4c99428c9281e0c2e4572c38",
+      "db0c6ab21ad549c49dc6515268bcfc76",
+      "a74ba6cdd9844f8eb583c5247c762a7e",
+      "180f632f4f0342f593b367617e1d3c8c",
+      "344e68b9dbe64ce5bd339e42ac7f7524",
+      "c5820a4ba06949a3a031deb485152257"
+     ]
+    },
+    "outputId": "0300326c-5e51-4a8a-bf64-0c0dc8197887"
+   },
+   "outputs": [
+    {
+     "output_type": "stream",
+     "name": "stdout",
+     "text": [
+      "=======================================================\n",
+      "  Training \u2014 15 epochs  |  Split: identity-based\n",
+      "  AMP enabled : True\n",
+      "  Checkpoint  : /content/drive/MyDrive/deepfake_model_v3/best_model_v2.pt\n",
+      "=======================================================\n",
+      "\n",
+      "Epoch 1/15  (LR: 1.00e-07)\n"
+     ]
+    },
+    {
+     "output_type": "display_data",
+     "data": {
+      "text/plain": [
+       "  train:   0%|          | 0/561 [00:00<?, ?it/s]"
+      ],
+      "application/vnd.jupyter.widget-view+json": {
+       "version_major": 2,
+       "version_minor": 0,
+       "model_id": "9df3f6dbbf0a4e7a91268b9735f1a0a7"
+      }
+     },
+     "metadata": {}
+    },
+    {
+     "output_type": "error",
+     "ename": "KeyboardInterrupt",
+     "evalue": "",
+     "traceback": [
+      "\u001b[0;31m---------------------------------------------------------------------------\u001b[0m",
+      "\u001b[0;31mKeyboardInterrupt\u001b[0m                         Traceback (most recent call last)",
+      "\u001b[0;32m/tmp/ipykernel_1563/680452557.py\u001b[0m in \u001b[0;36m<cell line: 0>\u001b[0;34m()\u001b[0m\n\u001b[1;32m     21\u001b[0m \u001b[0;34m\u001b[0m\u001b[0m\n\u001b[1;32m     22\u001b[0m     \u001b[0;31m# Pass scaler to train phase only \u2014 val/test never need it\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[0;32m---> 23\u001b[0;31m     train_loss, train_acc, train_auc, _, _ = run_epoch(\n\u001b[0m\u001b[1;32m     24\u001b[0m         model, train_loader, criterion, optimizer, 'train', scaler=scaler)\n\u001b[1;32m     25\u001b[0m     val_loss, val_acc, val_auc, val_all_preds, val_all_labels = run_epoch(\n",
+      "\u001b[0;32m/tmp/ipykernel_1563/2169471104.py\u001b[0m in \u001b[0;36mrun_epoch\u001b[0;34m(model, loader, criterion, optimizer, phase, scaler)\u001b[0m\n\u001b[1;32m     36\u001b[0m                     \u001b[0;31m# scaler.step: skips the update if gradients contain inf/nan\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[1;32m     37\u001b[0m                     \u001b[0;31m# (which can happen in float16) \u2014 prevents corrupt weight updates\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[0;32m---> 38\u001b[0;31m                     \u001b[0mscaler\u001b[0m\u001b[0;34m.\u001b[0m\u001b[0mstep\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0moptimizer\u001b[0m\u001b[0;34m)\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[0m\u001b[1;32m     39\u001b[0m \u001b[0;34m\u001b[0m\u001b[0m\n\u001b[1;32m     40\u001b[0m                     \u001b[0;31m# scaler.update: adjusts the scale factor for the next iteration\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n",
+      "\u001b[0;32m/usr/local/lib/python3.12/dist-packages/torch/amp/grad_scaler.py\u001b[0m in \u001b[0;36mstep\u001b[0;34m(self, optimizer, *args, **kwargs)\u001b[0m\n\u001b[1;32m    476\u001b[0m             \u001b[0;32mraise\u001b[0m \u001b[0mAssertionError\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0;34m\"No inf checks were recorded for this optimizer.\"\u001b[0m\u001b[0;34m)\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[1;32m    477\u001b[0m \u001b[0;34m\u001b[0m\u001b[0m\n\u001b[0;32m--> 478\u001b[0;31m         \u001b[0mretval\u001b[0m \u001b[0;34m=\u001b[0m \u001b[0mself\u001b[0m\u001b[0;34m.\u001b[0m\u001b[0m_maybe_opt_step\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0moptimizer\u001b[0m\u001b[0;34m,\u001b[0m \u001b[0moptimizer_state\u001b[0m\u001b[0;34m,\u001b[0m \u001b[0;34m*\u001b[0m\u001b[0margs\u001b[0m\u001b[0;34m,\u001b[0m \u001b[0;34m**\u001b[0m\u001b[0mkwargs\u001b[0m\u001b[0;34m)\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[0m\u001b[1;32m    479\u001b[0m \u001b[0;34m\u001b[0m\u001b[0m\n\u001b[1;32m    480\u001b[0m         \u001b[0moptimizer_state\u001b[0m\u001b[0;34m[\u001b[0m\u001b[0;34m\"stage\"\u001b[0m\u001b[0;34m]\u001b[0m \u001b[0;34m=\u001b[0m \u001b[0mOptState\u001b[0m\u001b[0;34m.\u001b[0m\u001b[0mSTEPPED\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n",
+      "\u001b[0;32m/usr/local/lib/python3.12/dist-packages/torch/amp/grad_scaler.py\u001b[0m in \u001b[0;36m_maybe_opt_step\u001b[0;34m(self, optimizer, optimizer_state, *args, **kwargs)\u001b[0m\n\u001b[1;32m    369\u001b[0m     ) -> Optional[float]:\n\u001b[1;32m    370\u001b[0m         \u001b[0mretval\u001b[0m\u001b[0;34m:\u001b[0m \u001b[0mOptional\u001b[0m\u001b[0;34m[\u001b[0m\u001b[0mfloat\u001b[0m\u001b[0;34m]\u001b[0m \u001b[0;34m=\u001b[0m \u001b[0;32mNone\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[0;32m--> 371\u001b[0;31m         \u001b[0;32mif\u001b[0m \u001b[0;32mnot\u001b[0m \u001b[0msum\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0mv\u001b[0m\u001b[0;34m.\u001b[0m\u001b[0mitem\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0;34m)\u001b[0m \u001b[0;32mfor\u001b[0m \u001b[0mv\u001b[0m \u001b[0;32min\u001b[0m \u001b[0moptimizer_state\u001b[0m\u001b[0;34m[\u001b[0m\u001b[0;34m\"found_inf_per_device\"\u001b[0m\u001b[0;34m]\u001b[0m\u001b[0;34m.\u001b[0m\u001b[0mvalues\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0;34m)\u001b[0m\u001b[0;34m)\u001b[0m\u001b[0;34m:\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[0m\u001b[1;32m    372\u001b[0m             \u001b[0mretval\u001b[0m \u001b[0;34m=\u001b[0m \u001b[0moptimizer\u001b[0m\u001b[0;34m.\u001b[0m\u001b[0mstep\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0;34m*\u001b[0m\u001b[0margs\u001b[0m\u001b[0;34m,\u001b[0m \u001b[0;34m**\u001b[0m\u001b[0mkwargs\u001b[0m\u001b[0;34m)\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[1;32m    373\u001b[0m         \u001b[0;32mreturn\u001b[0m \u001b[0mretval\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n",
+      "\u001b[0;32m/usr/local/lib/python3.12/dist-packages/torch/amp/grad_scaler.py\u001b[0m in \u001b[0;36m<genexpr>\u001b[0;34m(.0)\u001b[0m\n\u001b[1;32m    369\u001b[0m     ) -> Optional[float]:\n\u001b[1;32m    370\u001b[0m         \u001b[0mretval\u001b[0m\u001b[0;34m:\u001b[0m \u001b[0mOptional\u001b[0m\u001b[0;34m[\u001b[0m\u001b[0mfloat\u001b[0m\u001b[0;34m]\u001b[0m \u001b[0;34m=\u001b[0m \u001b[0;32mNone\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[0;32m--> 371\u001b[0;31m         \u001b[0;32mif\u001b[0m \u001b[0;32mnot\u001b[0m \u001b[0msum\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0mv\u001b[0m\u001b[0;34m.\u001b[0m\u001b[0mitem\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0;34m)\u001b[0m \u001b[0;32mfor\u001b[0m \u001b[0mv\u001b[0m \u001b[0;32min\u001b[0m \u001b[0moptimizer_state\u001b[0m\u001b[0;34m[\u001b[0m\u001b[0;34m\"found_inf_per_device\"\u001b[0m\u001b[0;34m]\u001b[0m\u001b[0;34m.\u001b[0m\u001b[0mvalues\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0;34m)\u001b[0m\u001b[0;34m)\u001b[0m\u001b[0;34m:\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[0m\u001b[1;32m    372\u001b[0m             \u001b[0mretval\u001b[0m \u001b[0;34m=\u001b[0m \u001b[0moptimizer\u001b[0m\u001b[0;34m.\u001b[0m\u001b[0mstep\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0;34m*\u001b[0m\u001b[0margs\u001b[0m\u001b[0;34m,\u001b[0m \u001b[0;34m**\u001b[0m\u001b[0mkwargs\u001b[0m\u001b[0;34m)\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[1;32m    373\u001b[0m         \u001b[0;32mreturn\u001b[0m \u001b[0mretval\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n",
+      "\u001b[0;31mKeyboardInterrupt\u001b[0m: "
+     ]
+    }
+   ],
+   "source": [
+    "# CELL 11 \u2014 Training loop\nhistory = {\n    'train_loss': [], 'train_acc': [], 'train_auc': [],\n    'val_loss'  : [], 'val_acc'  : [], 'val_auc'  : [],\n}\n\nbest_val_auc   = 0.0\nbest_real_prec = 0.0   # ISSUE 5 FIX: track best real-class precision\nbest_ckpt_path = os.path.join(SAVE_DIR, 'best_model_v2.pt')\npatience       = 5\nno_improve     = 0\n\nprint(f\"{'='*55}\")\nprint(f'  Training \u2014 {EPOCHS} epochs  |  Split: identity-based')\nprint(f'  AMP enabled : {torch.cuda.is_available()}')\nprint(f'  Checkpoint  : {best_ckpt_path}')\nprint(f\"{'='*55}\\n\")\n\nfor epoch in range(1, EPOCHS + 1):\n    print(f\"Epoch {epoch}/{EPOCHS}  (LR: {scheduler.get_last_lr()[0]:.2e})\")\n\n    # Pass scaler to train phase only \u2014 val/test never need it\n    train_loss, train_acc, train_auc, _, _ = run_epoch(\n        model, train_loader, criterion, optimizer, 'train', scaler=scaler)\n    val_loss, val_acc, val_auc, val_all_preds, val_all_labels = run_epoch(\n        model, val_loader, criterion, None, 'val', scaler=None)\n    scheduler.step()\n\n    history['train_loss'].append(train_loss)\n    history['train_acc'].append(train_acc)\n    history['train_auc'].append(train_auc)\n    history['val_loss'].append(val_loss)\n    history['val_acc'].append(val_acc)\n    history['val_auc'].append(val_auc)\n\n    # ISSUE 5 FIX: track real-class precision and save a secondary checkpoint\n    val_real_prec = precision_score(val_all_labels, val_all_preds, pos_label=0, zero_division=0)\n    history.setdefault('val_real_prec', []).append(val_real_prec)\n\n    print(f'  Train \u2014 loss:{train_loss:.4f}  acc:{train_acc:.4f}  AUC:{train_auc:.4f}')\n    print(f'  Val   \u2014 loss:{val_loss:.4f}  acc:{val_acc:.4f}  AUC:{val_auc:.4f}  real-prec:{val_real_prec:.4f}')\n\n    if val_auc > best_val_auc:\n        best_val_auc = val_auc\n        save_checkpoint(model, optimizer, scheduler, scaler, epoch, val_auc, best_ckpt_path)\n        no_improve = 0\n    else:\n        no_improve += 1\n        print(f'  No improvement {no_improve}/{patience}')\n\n    # ISSUE 5 FIX: secondary checkpoint optimising for real-class precision\n    if val_real_prec > best_real_prec:\n        best_real_prec = val_real_prec\n        best_real_prec_path = os.path.join(SAVE_DIR, 'best_real_prec.pt')\n        save_checkpoint(model, optimizer, scheduler, scaler, epoch, val_auc, best_real_prec_path)\n        print(f'  \u2605 New best real-precision checkpoint: {val_real_prec:.4f}')\n\n    if no_improve >= patience:\n        print(f'\\n  Early stopping at epoch {epoch}')\n        break\n    print()\n\nprint(f\"\\n{'='*55}\")\nprint(f'  Training complete!')\nprint(f'  Best Val AUC : {best_val_auc:.4f}')\nprint(f\"{'='*55}\")\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "metadata": {
+    "id": "njo-HagE9vHf"
+   },
+   "outputs": [],
+   "source": [
+    "# CELL 12 \u2014 Resume (ONLY if Colab disconnected \u2014 skip if training finished normally)\nfrom sklearn.metrics import precision_score  # needed for real-prec checkpoint\nRESUME_FROM = os.path.join(SAVE_DIR, 'best_model_v2.pt')\n\ncheckpoint = torch.load(RESUME_FROM, map_location=device, weights_only=False)\nmodel.load_state_dict(checkpoint['model_state'])\noptimizer.load_state_dict(checkpoint['optim_state'])\nscheduler.load_state_dict(checkpoint['sched_state'])\n# Restore scaler state so scale factor continues from where it left off\nif 'scaler_state' in checkpoint:\n    scaler.load_state_dict(checkpoint['scaler_state'])\nstart_epoch  = checkpoint['epoch'] + 1\nbest_val_auc = checkpoint['val_auc']\n\nprint(f'Resumed from epoch {checkpoint[\"epoch\"]}')\nprint(f'Best Val AUC : {best_val_auc:.4f}')\nprint(f'Current LR   : {scheduler.get_last_lr()[0]:.2e}')\nprint(f'Resuming from epoch {start_epoch}\\n')\n\nhistory    = {'train_loss':[],'train_acc':[],'train_auc':[],\n              'val_loss':[],'val_acc':[],'val_auc':[]}\npatience       = 5\nno_improve     = 0\nbest_real_prec = 0.0  # track real-class precision during resume\n\nfor epoch in range(start_epoch, EPOCHS + 1):\n    print(f\"Epoch {epoch}/{EPOCHS}  (LR: {scheduler.get_last_lr()[0]:.2e})\")\n\n    train_loss, train_acc, train_auc, _, _ = run_epoch(\n        model, train_loader, criterion, optimizer, 'train', scaler=scaler)\n    val_loss, val_acc, val_auc, _, _ = run_epoch(\n        model, val_loader, criterion, None, 'val', scaler=None)\n    scheduler.step()\n\n    for k, v in zip(['train_loss','train_acc','train_auc','val_loss','val_acc','val_auc'],\n                     [train_loss,  train_acc,  train_auc,  val_loss,  val_acc,  val_auc]):\n        history[k].append(v)  # (all_preds/all_labels discarded in resume loop \u2014 AUC-only tracking)\n\n    print(f'  Train \u2014 loss:{train_loss:.4f}  acc:{train_acc:.4f}  AUC:{train_auc:.4f}')\n    print(f'  Val   \u2014 loss:{val_loss:.4f}  acc:{val_acc:.4f}  AUC:{val_auc:.4f}')\n\n    if val_auc > best_val_auc:\n        best_val_auc = val_auc\n        save_checkpoint(model, optimizer, scheduler, scaler, epoch, val_auc, RESUME_FROM)\n        no_improve = 0\n    else:\n        no_improve += 1\n        print(f'  No improvement {no_improve}/{patience}')\n\n    # Real-precision secondary checkpoint (same as main training loop)\n    _, _, _, val_preds_r, val_labels_r = run_epoch(\n        model, val_loader, criterion, None, 'val_prec', scaler=None)\n    val_real_prec = precision_score(val_labels_r, val_preds_r, pos_label=0, zero_division=0)\n    if val_real_prec > best_real_prec:\n        best_real_prec = val_real_prec\n        save_checkpoint(model, optimizer, scheduler, scaler, epoch, val_auc,\n                        os.path.join(SAVE_DIR, 'best_real_prec.pt'))\n        print(f'  \u2605 New best real-precision: {val_real_prec:.4f}')\n\n    if no_improve >= patience:\n        print(f'\\n  Early stopping at epoch {epoch}')\n        break\n    print()\n\nprint(f'Training complete. Best Val AUC: {best_val_auc:.4f}')\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "metadata": {
+    "id": "-dezHruc9vHh",
+    "colab": {
+     "base_uri": "https://localhost:8080/",
+     "height": 428,
+     "referenced_widgets": [
+      "b4e03202333247e18d847122c7635f6b",
+      "c31418baeae54ba89478106663aa3280",
+      "5a852984b4844fddbc3d4cbfd64b19b2",
+      "28a2f815a91e46b893bd3d31e685ed69",
+      "5c9179ca28004246a65e79286531c9c9",
+      "240333f3c2b143b0ba0592f8f7f3efb3",
+      "f0e5f76e29094ed39ed6ed2b313293b2",
+      "5117877ff2444ffdb83f270ba3935312",
+      "b2989c3022b74cce9758a2aa4de67f40",
+      "7ed0754497d84a9ead8ca1e7a7a820d9",
+      "a1feeb02ecfa4a39962695389eef70b3",
+      "6f9a84657cf0496b9feef72405b998dc",
+      "9404e0b324fd43ccbfde64783b63e607",
+      "3f9506a054a64934a4751c2382a9c86d",
+      "44052577faf240ca811c46006ef2bacc",
+      "68386d106f224413b45eeb4972204d62",
+      "975e3224ee434ee99562b8aee14b3a98",
+      "7a66f1ce94794469a9f5d24901476ac4",
+      "e4f72d51fe414a779e2d24886752fe35",
+      "aa525b05caf743fcbeb70cc6dcabff64",
+      "56deb560f03d4b2eb8531d29b52d2258",
+      "14fbde23f9f34608816831bca50caf3e"
+     ]
+    },
+    "outputId": "307842fd-a863-4579-ce9d-c789448fe3e5"
+   },
+   "outputs": [
+    {
+     "output_type": "stream",
+     "name": "stdout",
+     "text": [
+      "Loaded best model \u2014 epoch 14, Val AUC 0.9973\n",
+      "\n",
+      "Finding optimal classification threshold from validation set...\n"
+     ]
+    },
+    {
+     "output_type": "display_data",
+     "data": {
+      "text/plain": [
+       "Val (threshold search):   0%|          | 0/124 [00:00<?, ?it/s]"
+      ],
+      "application/vnd.jupyter.widget-view+json": {
+       "version_major": 2,
+       "version_minor": 0,
+       "model_id": "b4e03202333247e18d847122c7635f6b"
+      }
+     },
+     "metadata": {}
+    },
+    {
+     "output_type": "stream",
+     "name": "stdout",
+     "text": [
+      "Optimal threshold (max-F1 on val): 0.0001  (default was 0.5)\n"
+     ]
+    },
+    {
+     "output_type": "display_data",
+     "data": {
+      "text/plain": [
+       "Testing:   0%|          | 0/131 [00:00<?, ?it/s]"
+      ],
+      "application/vnd.jupyter.widget-view+json": {
+       "version_major": 2,
+       "version_minor": 0,
+       "model_id": "6f9a84657cf0496b9feef72405b998dc"
+      }
+     },
+     "metadata": {}
+    },
+    {
+     "output_type": "stream",
+     "name": "stdout",
+     "text": [
+      "=============================================\n",
+      "  Test Accuracy : 0.9847\n",
+      "  Test AUC-ROC  : 0.9975\n",
+      "=============================================\n",
+      "\n",
+      "              precision    recall  f1-score   support\n",
+      "\n",
+      "        real       0.94      0.95      0.94       144\n",
+      "        fake       0.99      0.99      0.99       899\n",
+      "\n",
+      "    accuracy                           0.98      1043\n",
+      "   macro avg       0.97      0.97      0.97      1043\n",
+      "weighted avg       0.98      0.98      0.98      1043\n",
+      "\n",
+      "Real avg fake-prob: 0.032  (ideal ~0.0)\n",
+      "Fake avg fake-prob: 0.954  (ideal ~1.0)\n"
+     ]
+    }
+   ],
+   "source": [
+    "# CELL 13 \u2014 Final evaluation on test set\n",
+    "best_ckpt_path = os.path.join(SAVE_DIR, 'best_model_v2.pt')\n",
+    "ckpt = torch.load(best_ckpt_path, map_location=device, weights_only=False)\n",
+    "model.load_state_dict(ckpt['model_state'])\n",
+    "print(f\"Loaded best model \u2014 epoch {ckpt['epoch']}, Val AUC {ckpt['val_auc']:.4f}\\n\")\n",
+    "\n",
+    "dataset.set_augment(False)  # ensure augmentation is OFF for test\n",
+    "model.eval()\n",
+    "\n",
+    "# ISSUE 1 FIX: find optimal threshold from validation set instead of hardcoding 0.5\n",
+    "from sklearn.metrics import precision_recall_curve\n",
+    "print('Finding optimal classification threshold from validation set...')\n",
+    "val_probs_thresh, val_labels_thresh = [], []\n",
+    "with torch.no_grad():\n",
+    "    for videos, labels in tqdm(val_loader, desc='Val (threshold search)'):\n",
+    "        logits = model(videos.to(device, non_blocking=True))\n",
+    "        probs  = torch.softmax(logits.float(), dim=1)[:, 1]\n",
+    "        val_probs_thresh.extend(probs.cpu().numpy())\n",
+    "        val_labels_thresh.extend(labels.numpy())\n",
+    "\n",
+    "precisions, recalls, thresholds = precision_recall_curve(val_labels_thresh, val_probs_thresh)\n",
+    "f1s = 2 * precisions * recalls / (precisions + recalls + 1e-8)\n",
+    "best_thresh = float(thresholds[np.argmax(f1s)])\n",
+    "print(f'Optimal threshold (max-F1 on val): {best_thresh:.4f}  (default was 0.5)')\n",
+    "\n",
+    "# Now evaluate on test set using the optimal threshold\n",
+    "all_preds, all_labels, all_probs = [], [], []\n",
+    "\n",
+    "with torch.no_grad():\n",
+    "    for videos, labels in tqdm(test_loader, desc='Testing'):\n",
+    "        logits = model(videos.to(device, non_blocking=True))\n",
+    "        probs  = torch.softmax(logits.float(), dim=1)[:, 1]\n",
+    "        # ISSUE 1 FIX: use optimal threshold instead of argmax (implicit 0.5)\n",
+    "        preds  = (probs.cpu().numpy() >= best_thresh).astype(int)\n",
+    "        all_preds.extend(preds)\n",
+    "        all_labels.extend(labels.numpy())\n",
+    "        all_probs.extend(probs.cpu().numpy())\n",
+    "\n",
+    "test_acc = accuracy_score(all_labels, all_preds)\n",
+    "test_auc = roc_auc_score(all_labels, all_probs)\n",
+    "\n",
+    "print(f\"{'='*45}\")\n",
+    "print(f'  Test Accuracy : {test_acc:.4f}')\n",
+    "print(f'  Test AUC-ROC  : {test_auc:.4f}')\n",
+    "print(f\"{'='*45}\\n\")\n",
+    "print(classification_report(all_labels, all_preds, target_names=['real', 'fake']))\n",
+    "\n",
+    "# Per-class confidence check \u2014 catches leakage if fake avg-prob is still 1.000\n",
+    "real_p = [p for p, l in zip(all_probs, all_labels) if l == 0]\n",
+    "fake_p = [p for p, l in zip(all_probs, all_labels) if l == 1]\n",
+    "print(f'Real avg fake-prob: {np.mean(real_p):.3f}  (ideal ~0.0)')\n",
+    "print(f'Fake avg fake-prob: {np.mean(fake_p):.3f}  (ideal ~1.0)')"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "metadata": {
+    "id": "3sE5q1Li9vHi",
+    "colab": {
+     "base_uri": "https://localhost:8080/",
+     "height": 751
+    },
+    "outputId": "2c37973b-5cec-45fe-96dd-5a26baef3c23"
+   },
+   "outputs": [
+    {
+     "output_type": "display_data",
+     "data": {
+      "text/plain": [
+       "<Figure size 1800x500 with 3 Axes>"
+      ],
+      "image/png": "iVBORw0KGgoAAAANSUhEUgAABv0AAAHvCAYAAAB36RObAAAAOnRFWHRTb2Z0d2FyZQBNYXRwbG90bGliIHZlcnNpb24zLjEwLjAsIGh0dHBzOi8vbWF0cGxvdGxpYi5vcmcvlHJYcgAAAAlwSFlzAAAPYQAAD2EBqD+naQAAc+FJREFUeJzs3XmcXfP9P/DXTSKTTRKRndgiRa0tFSktKhWUikbtJCjVlmqDoqWk2qZqKaXaakuqpZQvaqtWY6klxFaEhFJbkUSQRcgic35/+M3UyGQkI5OTK8/n4zEP5tzPOfdzXveem/dj3vecUymKoggAAAAAAABQtVqVPQEAAAAAAADgw9H0AwAAAAAAgCqn6QcAAAAAAABVTtMPAAAAAAAAqpymHwAAAAAAAFQ5TT8AAAAAAACocpp+AAAAAAAAUOU0/QAAAAAAAKDKafoBAAAAAABAldP0AwCoQtttt10qlUrZ0/jQfv7zn2fDDTdMhw4dUqlUcs4555Q9JVrI3//+92y99dZZZZVVUqlUMnTo0GZtp1KpZLvttluqc6Npt99+eyqVSk499dSyp7LcWx4/m0899dRUKpXcfvvtZU+lRYwZMyaVSiVjxoxpsHyttdbKWmutVcqcloZF7deSGjFiRCqVSp577rmlMi8AAJZvmn4AACWrVCpL9LO8euGFF/L1r389AwYMSLt27dKpU6esvfba+cIXvpDTTz89s2fPbjD+8ssvz9FHH52ampocffTROeWUU7LVVluVNPvlz/tf9/bt26d3797ZZpttcuyxx+aRRx4pe4qL7bnnnsvuu++e//znPzn44INzyimnZJ999il7WovlueeeW+i16NChQ/r27Zsddtgh3//+9/PMM88sledaWn/kbw7N1IXVvR4/+clPyp5Kk5rTlK17X48YMaLF5lVn9uzZ+fGPf5xPfvKT6dSpU2pqarL66qvnM5/5TE488cSldvwsjiVtgNa9Bxb3Z1nkCQAATWlT9gQAAFZ0p5xyykLLzjnnnMyYMaPRx5LkkksuyVtvvdXSU1tsjzzySLbbbrtMnz49W2+9dXbeeed06tQpL7zwQu68887cdNNNGTZsWNZdd936dW644Yb6//bt27esqS/XVl111Rx55JFJkvnz52fatGl5+OGHc9ZZZ+Wss87KIYcckgsuuCA1NTUlz7Rp//jHPzJnzpycddZZ2W+//cqeTrP0798/BxxwQJJk7ty5mTp1asaPH5/TTjstP/7xj/Od73wnP/rRj5brxnxzbbnllpk4cWK6d+9e9lRohiOPPDL77LNP1lhjjWX+3LNmzco222yTRx99NOuuu24OOOCArLrqqpk2bVrGjx+fn/zkJ+nfv3/69++/1J977NixH3obm2222UL/Dj/33HP5/e9/n0033XShM5Y322yzD/2cdfbYY49stdVW6dOnz4fazujRo3PCCSdktdVWW0ozAwBgeabpBwBQssbOzhgzZkxmzJixyDM3yvjjbVNGjhyZ6dOn55JLLsmBBx640OPjxo1bqGHw8ssvJ4mGXxO6d+/e6HtgwoQJOfDAA3PRRRdl3rx5+cMf/rDsJ7cEPgqv9brrrtvoa3HXXXflwAMPzOjRo9O6deucdtppy35yLaxDhw5Zf/31y54GzdS9e/fSGrbnnHNOHn300XzlK1/JhRdeuFBT/Nlnn83cuXNb5LmXRiNxs802W6iRd/vtt+f3v/99Nttssxa95G2XLl3SpUuXD72dPn36fOjGIQAA1cPlPQEAqlBj941676UBr7/++gwcODAdOnTIaqutlpNPPjm1tbVJUn+GQvv27bPGGmvkjDPOaPQ5iqLIRRddlK233jqdO3dOhw4dssUWW+Siiy5aaOy4cePStWvXRht+STJo0KB07dq1wTxvu+22JA0vY/le119/fbbffvt06dIl7du3z6abbpqzzz4777zzToNx771M3cSJE7PHHntk1VVXrb+HUZm5vPdScmPGjMknP/nJdOjQ4UNfRnGjjTbK3//+9/To0SN//OMfM378+IXG/POf/8xuu+2W7t27p6amJgMGDMhJJ520yDNEF3f8ey8leNddd2W77bbLyiuvnK5du2bYsGF5+umn68fWvTZ1Z8psv/329a913eX1brvtthxyyCFZb7310qlTp3Tq1ClbbLFFLrzwwsXOoyiKfPvb306lUsn++++f+fPn1y9f3NequbbZZpvcfPPNqampyU9/+tO8+OKLC435y1/+kh122CGrrLJK2rVrl4022ihnnnlmFixYUD9mxIgROfjgg5MkBx988CKPi1mzZuWUU07JhhtumPbt26dr164ZMmRI7rrrrkbnN2vWrIwaNSqbbLJJOnTokC5duuQTn/hETj755MyfP7/+9UySO+64o8Hz1l1mtKnLR06YMCF77bVXevbsmZqamqy99tr51re+lddee22hsXX3WHvzzTdz9NFHp2/fvqmpqckmm2ySq666arHyXl7cdddd2XbbbdOxY8esuuqq2XvvvRt97es093Pjsssuy2abbZb27dunT58+Ofroo/P22283GLv99tsnSUaNGtXg9au7h9v7L2k5ZsyYrL322kne/dx77zq33357TjrppFQqlfz5z39udF8uuuiiVCqVjB49+gNzGjduXJLkG9/4RqNnwa699toLNZTr3ifTp0/PV7/61fTu3Tvt2rXLJz7xifzpT3/6wOd8/3bqbLfddhk1alSShp9FS+u+fx/0eT9jxoycfvrp2XbbbdO3b9+0bds2ffv2zUEHHdToJU4XdbnfukvxTpkyJcOHD0/37t3Tvn37bLXVVo1etrSxe/q995h+4IEH8vnPfz4rr7xyunTpkj322GOR9/+7+uqrs8UWW6R9+/bp1atXDjvssLzxxhtVf/9EAICPEmf6AQB8xFxzzTX5+9//nqFDh2brrbfOjTfemB/+8IcpiiJdunTJD3/4w+y+++7Zbrvt8n//93/5zne+k169euWggw6q30ZRFNl///3zpz/9KQMGDMh+++2Xtm3b5pZbbsmhhx6aJ554ImeeeWb9+FVXXTWTJ0/Oyy+//IFnc9VdLm3MmDF5/vnnG72E6dlnn51jjjkm3bp1y3777ZeOHTvmuuuuyzHHHJM777wzV1999UJ/QH766aez1VZbZeONN86IESPy2muvpW3btqXmUueMM87Ibbfdlt133z077rhjWrdu/cEv5Afo0aNHjjjiiJx22mm54oorsuWWW9Y/9stf/jLf+MY30rVr1+y2227p2bNnHnjggfzoRz/Kbbfdlttuu61BNks6PknuvffejB49OjvttFOOOuqoPP7447nmmmty55135t57780666yTrl275pRTTsntt9+eO+64I8OHD6//w3Ddf08//fT6126PPfbI9OnTc/PNN+erX/1qnnzyyZx11llN5jB//vyMGDEil112Wb71rW/l7LPPTqVSafZr1Rzrrbde9tprr/zhD3/Itddem6OOOqr+sRNPPDE/+clPstpqq+VLX/pSunTpkjvvvDPHHXdc7rvvvlx55ZVJkqFDh2b69On5y1/+kt13373RywS+/vrr+exnP5vHH388W2+9dY444ojMnDkzf/nLX7L99tvnyiuvbHC5walTp2bbbbfNpEmTstlmm+VrX/taamtrM2nSpJx++uk55phjstZaa+WUU07JqFGjsuaaaza4J9kHXarwrrvuypAhQzJv3rzsueeeWWuttTJu3Lice+65ueGGG3LvvfcudIbZ/Pnzs+OOO+aNN97IsGHD8tZbb+Xyyy/PXnvtlZtvvjk77rjjEue/rI0dOzY777xzWrVqlb333jt9+/bN2LFjs/XWW2eVVVZZaHxz34vnn39+br755uy+++753Oc+l5tvvjk///nPM23atFx66aVJ3m1k1V1uctttt23whYK6L1q832abbZajjz4655577kKXqFxrrbVy2GGHZfTo0fntb3+bvfbaa6H1f/Ob36RNmzb1TeqmrLrqqkmSp556aokufTlv3rwMHjw4b775Zg488MDMnj07f/7zn7Pffvtl2rRpDY6xxVX33n7/Z9GicmquRX3eT5w4Md///vez/fbbZ4899kjHjh0zadKkXHbZZbnxxhvz0EMPZc0111ys55g+fXq22WabdOnSJQceeGCmTp2aK664IkOGDMmDDz6YjTbaaLG2c//99+enP/1ptt9++3z1q1/Nww8/nGuvvTaPPfZYJkyYkHbt2tWPveiii3LooYemc+fOOeigg9KlS5fcdNNN+fznP5/58+dnpZVWWvKwAABY+goAAJY7a665ZtFUqbbtttsu9PjFF19cJClWWmmlYvz48fXLZ86cWfTs2bPo0KFD0bt37+KZZ56pf+yFF14o2rZtW2y88cYNtnXhhRcWSYqDDz64mDdvXv3yuXPnFrvttluRpHjggQfql48cObJIUqy99trF6aefXtxzzz3F7Nmzm9zHxvahKIri6aefLtq0aVP07NmzeOGFF+qXz5kzp9hmm22KJMUll1xSv/zZZ58tkhRJiu9///sLba/MXE455ZQiSdGxY8fi0UcfbTKP90tSrLfeek2OGTt2bJGk+MxnPlO/7PHHHy/atGlTbLrppsW0adMajB89enSRpDjzzDObPf62226rz/tXv/pVg/G/+tWviiTFrrvu2mB5XQ633XbbQvvwn//8Z6Fl8+fPLz7/+c8XrVu3Lp5//vkGjyUptt1226IoimLWrFnFjjvuWCQpRo8e3WDckr5Wi1L3/hoyZEiT4373u98VSYoDDzywftnf//73+nXffPPN+uW1tbXFEUccUSQprrrqqvrlde/Viy++uNHn2G+//YokxW9+85sGy6dMmVL069ev6NGjR/H222/XLx82bFiRpPjud7+70LYmT55czJ8/v/739+b6fnWv+SmnnFK/bMGCBUX//v2LJMXNN9/cYPxxxx1XJCkOOeSQBsvrPtd23333Yu7cufXL//GPfyxWxsta3evx3vfWggULinXWWaeoVCrFnXfeWb+8tra2/vV5/+dacz83unTpUkyaNKl++VtvvVV87GMfK1q1alW89NJL9csbe33eq7Hjr+59PXz48EbX2XnnnYtKpVI8++yzDZZPmDChSFIMHTq00fXe7y9/+UuRpFh55ZWLY445pvjb3/620OfM+9W9Tz772c82eJ+8+OKLRffu3Yuampriv//9b/3yRR03a665ZrHmmms2WNbUZ9Hiqsv7/dl90Of99OnTi9dee22h5bfeemvRqlWr4itf+UqD5Yvar7r32Ne//vViwYIF9ct/+9vfFkmKr371qw3GDx8+vEjS4LV87+f45Zdf3mD8gQceWCQp/vSnP9Uve+ONN4pOnToVHTt2LJ566qn65fPnzy8+97nPFUkWyhoAgHK4vCcAwEfMAQcckE996lP1v6+88srZdddd89Zbb+VrX/ta1llnnfrH+vXrl2222SZPPPFEg8tmnn/++enYsWN+8YtfNPj2ftu2bfOjH/0oSRpcZu1HP/pRRowYkeeffz7HH398Pv3pT6dz587ZfPPN88Mf/jDTp09f7Plfdtlleeedd3LMMcekX79+9ctrampy+umnJ8lClztLkt69e+d73/vecpVLncMPPzwbb7zxYuz9kqk7q3LatGn1y37961/nnXfeyXnnnVd/lk2d73znO+nRo0eDOS7p+Dof+9jHcthhhzVYdthhh2XAgAG58cYb8+qrry7WPtRdZvC92rRpkyOOOCILFiyovwzs+02bNi2f+9znMnbs2Fx00UU54YQTGjze3NequRp7Lc4///wkyYUXXpiOHTvWL69UKvnJT36SSqWy2HOYNm1arrjiinzuc5/LV77ylQaP9ezZM8cdd1xeffXV/OMf/0iSTJ48OVdffXX69+/f6GU5e/XqlTZtmn/hl7vvvjvPPPNMdt555wwZMqTBY9///vfTrVu3XHbZZZk3b95C6/7sZz9rcOboDjvskDXXXDP3339/s+ezrNx11135z3/+k1133TXbbLNN/fJKpZIf//jHjZ7F29z34tFHH5311luv/vf27dtn3333TW1tbR588MGluVsLOeKII1IURX73u981WP7b3/42SRY69hfli1/8Ys4666wURZGzzjorQ4YMSffu3bPuuuvmyCOPzL///e9FrvvjH/+4wftk9dVXz9FHH525c+fm8ssvb8ZeLRuL+rzv0qVLunXrttDy7bffPhtuuGH9sbs4OnbsmNNPPz2tWv3vTzrDhw9PmzZtlug4+uxnP5u99967wbJDDjkkSRps5y9/+UvefPPNHHrooRkwYED98jZt2uSHP/zhYj8fAAAtz+U9AQA+Yhq7hFqfPn2afGzBggWZMmVKVltttbz11lt57LHH0rdv3/om23vV3S9t0qRJ9cvatWuXiy++OKeddlpuuummjB8/PuPHj89DDz2Uhx56KL/+9a9zxx13NGisLcrDDz+cJI3e927QoEFp165d/vWvfy302KabbrrQJSjfq4xc6rz30pst7d57702S/O1vf8vYsWMXenyllVZqMMclHV9n6623bvAH5yRp1apVtt566/z73//OI488ksGDB3/gfGfNmpUzzzwz1157bZ555pnMnj27weMvv/zyQutMmTIlW2+9dV588cVcc8012W233Ro8/mFeq6Xp3nvvTceOHRd5D8H27dsv9hzuv//+LFiwIHPnzm20iVfXPJk0aVJ23XXXPPDAAymKIttvv32LXHavqeO07r6Mf//73/Pkk082aIB07dq10Ubv6quvXn//t6ZMnz4955xzTrPnXWe77bZr1r01H3nkkSTJZz7zmYUeW3PNNdOvX78G90P7MO/FzTfffKFlq6++epIs0RcpmuMLX/hCVltttVx88cU59dRT07p168ybNy9/+MMf0q9fv+y0007182js9Xjve3TkyJE57LDDcvPNN+eee+7JAw88kPvuuy+/+MUv8rvf/S5XXHFFvvjFLzZYv02bNhk0aNBC263Lve79tzxq6vP+9ttvzznnnJP77rsv06ZNa/Clkqb+/Xq/j33sY+nUqVODZW3atEmvXr2W6L2xuO+xuvf9exvddQYOHPihvkAAAMDSpTIDAPiI6dy580LL6v4g19RjdX98fuONN1IURV566aWMGjVqkc/z/uZM8u4fCw8//PAcfvjhSZJnnnkmhxxySP75z3/m29/+dv7yl7984PxnzpyZ5N0zkd6vUqmkV69eeemllxZ6rLHx71VmLh80t+aqa4j16NGjftnrr7+eJPVnEH2QJR1fZ1H7VLd8xowZH7iNefPmZbvttstDDz2UT3ziEznwwAOz6qqrpk2bNvX3KZs7d+5C673yyiuZOXNm1l133QwcOHChxz/Ma9Vci3ot3nnnnaUyh7rX6e67787dd9/9gdury3+11VZbrO0vqaaO0+R/DfW6cXW6dOnS6Pg2bdqktrb2A593+vTpTea5JJrT9KvLtWfPno0+3qtXrwZNvw/zXmzqc2nBggVLMu0l1rp163zlK1/JqFGj8te//jW77rprrrnmmrz22ms58sgj6xv+i3o93t+YXnnllfPlL385X/7yl5O8m+N3v/vdXHDBBTn00EPz0ksvNWh6de/efaEvFSRL9vlSlkUdE1deeWX23nvvdOrUKUOGDMlaa62VDh06pFKp1N/jdnE19t5I3n1/LMl7Y3HfY3XHcWPv+1atWi10704AAMqj6QcAQAN1fwTcfPPN88ADD3yobfXv3z9jxozJOuusk1tvvXWJnn/KlClZc801GzxWFEWmTJnS6B8qK5XKh5rr4s6rObm01Nxuv/32JGlw2dK6ec6cOTMrr7zyB25jScfXmTJlSpPLF9Xcea+//OUveeihh3LooYfWXzawzuWXX57f//73ja632WabZfjw4fnKV76S7bffPrfeemuDP7Qvzffw4lrUa1GpVBpc8rO56vbpmGOOyZlnnvmB47t27ZokjTbIl4b3HqeNmTx5coNxS8taa62VoiiW6jaXRN37eurUqY0+/v48yngvLi1f+cpX8sMf/jC/+c1vsuuuu+a3v/1tWrVqVX/5x6T5r0eXLl1y/vnn58Ybb8zzzz+fxx57rMFZZ9OmTUttbe1Cjb8l+Xwpy6I+70899dS0a9cuDz74YINLZCZZri9XmvzvfdzY+762tjbTpk1rsS8YAACwZNzTDwCABlZeeeVssMEGmThx4lK5hNz7L0H2QT7xiU8k+V8T5b3uu+++zJkzp9HLcba0pZ3Lh/Xqq6/m17/+dZJkn332qV9ed+Zb3WU7P8iSjq9z9913L3RmVm1tbe65555UKpVsuummH7iNZ555Jkmy++67L/TYnXfe2eS6Bx98cC6++OJMmjQp22+/fYNmy7J+rZ566qn8+c9/Tk1NTfbYY4/65QMHDsxrr73W5H3L3qvufnCNnanzqU99KpVKZbEugZkkW2yxRVq1apXbbrut/mzVprRq1WqJzhBq6jidPXt2HnjggbRv377BPek+Cure1429P59//vm8+OKLDZYti/diU++bD7PO6quvni984Qu56aabcs8992Ts2LEZMmRI1lhjjQ834f+vUqk0uNfle73zzjuNvtfrcq97/y2p5mS1tDzzzDPZYIMNFmr4vfLKK/nPf/6zzOezJOre942dZTx+/PgGlykFAKBcmn4AACzkm9/8Zt56660cdthhjV527tlnn21wCbsf/OAHC/2xO3n3zLyf/OQnSRq/F1Bj9ttvv7Rp0yZnn312g/u5zZs3L8cff3ySZMSIEUuwN0vPkubSUh5//PHsuOOOmTp1aoYPH54tttii/rGvf/3radOmTY466qi88MILC607ffr0BvfDWtLxdZ566qn85je/abDsN7/5TZ566ql84QtfaHCZy0WpO5PzrrvuarD8jjvuWGjbjTnooIMyZsyYPPnkk9luu+3qzy5Llt1rdffdd2fIkCGZO3duTjjhhAZnu3zzm99MkhxyyCF57bXXFlp38uTJmThxYv3v3bp1S5JGj6XevXtnr732yj333JMzzjij0bOr7rvvvrz11ltJ3r3E4LBhw/LMM880evnFqVOnNvhDfbdu3fLf//53cXc7W2+9dfr375+//vWv+cc//tHgsR/+8Id57bXXsu+++y7RfcqqwTbbbJO11147N9xwQ4P3bVEU+e53v9toM6ml34tNvW8WZZVVVkmlUvnAdb761a/mnXfeyZe//OUURZHDDjtsieb261//Ovfff3+jj1177bWZOHFiunbtmo022mihx7/73e9m3rx59b//97//zbnnnpuampoGX3RYEs3JamlZc8018/TTTzf4gsKcOXPyta99bbEa82Xafffd06lTp/zud7+r/7JG8m5z9uSTTy5xZgAAvJ/LewIAsJCvfvWruffee/P73/8+d999dwYPHpy+fftmypQpmTRpUu67775cdtllWWuttZIkZ599dk499dRsscUW2XzzzdOtW7e89tprue222/LUU09l1VVXzVlnnbVYz92/f/+cfvrpOeaYY7LJJptkr732SseOHXP99dfnySefzO67754DDjigBfd+0ZY0lw9r2rRp9ffGeuedd/Laa6/loYceyvjx45O8e/m9X/ziFw3W2WijjXLBBRfka1/7WtZbb73ssssu6d+/f2bNmpX//Oc/ueOOOzJixIj86le/atb4OkOGDMk3v/nN3HTTTdlwww3z+OOP5/rrr0/37t1z7rnnLtb+7bbbbllrrbXy05/+NBMmTMhGG22UJ598MjfccEP22GOPXHXVVR+4jQMPPDCtWrXK8OHDs9122+W2225Lnz59lvpr9fTTT9e/FvPmzcvUqVMzfvz4PPbYY2ndunVOOumknHLKKQ3W2WmnnXLyySfntNNOy7rrrpuddtopa665Zl577bU8/fTTufPOO/PDH/4wG2ywQZJk0KBBad++fc4555y88cYb9Y3Tk046KUlywQUX5Mknn8x3vvOd/OEPf8igQYPStWvXvPjii3nggQfy73//O6+88ko6dOhQP37ChAn50Y9+lJtuuimf+9znUhRFnnrqqfz973/PlClT6i8D+rnPfS5//vOfM3To0HziE59I69at88UvfjGbbLJJo3m0atUqY8aMyZAhQ7LLLrvky1/+ctZcc82MGzcut99+e/r371/f8P8oadWqVS688MLssssuGTx4cPbee+/07ds3t956a1555ZVssskmefTRRxus09KfG+uvv3769u2byy+/PDU1NVl99dVTqVRy1FFHLfIymJ06dcqnPvWp/POf/8yBBx6YAQMGpFWrVjnwwAMbXFa57j37/PPPp3fv3tltt92WaG5//etfc8QRR2TdddfN1ltvnb59+2b27Nl5+OGHc+edd6ZVq1a54IILUlNT02C9Pn36ZPbs2dlkk02y2267Zfbs2fnzn/+c1157LT//+c+bfSnJ7bffPpVKJd/97nfz+OOPp0uXLunatWuOPPLIZm1vSRx11FE56qij8olPfCJ77rln3nnnndxyyy0piiKbbrppHnnkkRafQ3N17do1Z599dg4//PBsvvnm2WeffdKlS5fcdNNNqampSd++fRu9ByMAAMueph8AAAupVCoZM2ZMdtlll/zmN7/JDTfckDfffDM9e/bMgAEDcuaZZ2bw4MH146+//vrcdNNNueOOO3Ldddfl1VdfTU1NTdZZZ50ce+yxGTlyZPr06bPYzz9y5Misu+66Ofvss/PHP/4x8+bNy8c+9rGcddZZ+eY3v9ni9+9blCXN5cN67bXX6s/SqqmpSZcuXTJgwIAce+yxOfDAAxfZkDnssMOy2Wab5eyzz84///nPXH/99enSpUvWWGONfPvb387w4cM/1Pgk2WqrrXLSSSflpJNOys9//vO0bt06Q4cOzU9/+tOss846i7V/nTp1yq233prjjjsu//znP3P77bdnww03zKWXXppevXotVtMvSfbff//6hkXdPf769u27VF+r954x1759+3Tt2jXrr79+Tj755AwfPjz9+/dvdL0f/OAH+exnP5uf//znGTt2bKZPn55VV101a6+9dk499dTsv//+9WO7deuWq666Kqeeemp+85vf5O23307yv6Zft27dcs899+T888/PFVdckUsvvTS1tbXp3bt3Nt1005x88snp3r17/fa6d++ee++9N2eeeWauvPLKnH/++WnXrl3WXnvtnHDCCQ0urVjXqL311ltz/fXXp7a2Nquvvvoi32PJu2e93XvvvfnBD36Qv//975kxY0b69u2bo48+OieddFKDuXyUDB48OGPHjs1JJ52UK6+8Mu3bt88OO+yQK6+8MgcddNBC41v6c6N169a5+uqrc/zxx+dPf/pTZs2alSQ54IADmrz33R/+8Id8+9vfzg033JAZM2akKIpss802DZp+dcfVD3/4w4wYMSJt2izZnxBOP/30bL311rnlllvyz3/+M6+88kqSZLXVVsvw4cNz1FFHNbiXX522bdvmlltuyQknnJA//OEPmT59etZff/2cd9552XfffZdoDu/18Y9/PBdffHHOOuusnHfeeZk7d27WXHPNZdL0+8Y3vpGVVlop5513Xn7zm9+ka9eu+cIXvpDRo0fny1/+cos//4d12GGHZZVVVsmPf/zjjBkzJl26dMkXv/jFnH766VlzzTUX+RkIAMCyVSnKvAs6AABQVW6//fZsv/32OeWUU+rPfAM+unbdddfcdNNNeeqpp7Luuuu2+PPVnfG4LC6VzIf39NNPZ8CAAdlrr71yxRVXlD0dAIAVnusvAAAAAAt54oknctNNN+Xzn//8Mmn4sfx64403Mnfu3AbL3n777Xz7299OkgwdOrSEWQEA8H4u7wkAAADUu+yyy/Lkk0/mkksuSZKF7lfJiueOO+7IoYcemh133DFrrLFGpk2blltvvTXPPfdcPve5z2Xvvfcue4oAAETTDwAAAHiPCy+8MHfeeWfWXHPN/O53v8unP/3psqdEyTbccMN8/vOfz913351rr702SbLuuuvmtNNOy7HHHptWrVxICgBgeeCefgAAAAAAAFDlfBULAAAAAAAAqpymHwAAAAAAAFQ5TT8AAAAAAACocpp+AAAAAAAAUOU0/QAAAAAAAKDKafoBAAAAAABAldP0AwAAAAAAgCqn6QcAAAAAAABVTtMPAAAAAAAAqpymHwAAAAAAAFQ5TT8AAAAAAACocpp+AAAAAAAAUOU0/QAAAAAAAKDKafoBAAAAAABAldP0AwAAAAAAgCqn6QcAAAAAAABVTtMPAAAAAAAAqpymHwAAAAAAAFQ5TT8AAAAAAACocpp+AAAAAAAAUOU0/YCPlDFjxqRSqeSBBx4oeyoAAMvUBRdckEqlkoEDB5Y9FQCAqtNULfXcc8+lUqnkzDPPbHTdM888M5VKJc8999xCj11zzTXZeeed071797Rt2zZ9+/bNXnvtlVtvvfUD51T3d666nzZt2mS11VbLiBEj8tJLLzW6TlEU+cMf/pDPfvaz6dq1azp06JCNN944P/jBDzJ79uxFPteHmSew/GhT9gQAAAD48C699NKstdZaGT9+fJ5++umsu+66ZU8JAKBqLO1aqiiKHHLIIRkzZkw+8YlPZOTIkendu3deeeWVXHPNNdlhhx1y991359Of/vQHbusHP/hB1l577cyZMyf33ntvxowZk7vuuisTJkxIu3bt6sctWLAg++23X/785z/nM5/5TE499dR06NAhd955Z0aNGpUrr7wy//jHP9KrV68WmSdQPk0/AACAKvfss8/mnnvuydVXX52vfvWrufTSS3PKKaeUPa2FzJ49Ox07dix7GgAADbRELXXWWWdlzJgx+da3vpWzzz47lUql/rHvfe97+cMf/pA2bRbvz/M777xztthiiyTJV77ylXTv3j2nn356rrvuuuy11171437605/mz3/+c4499ticccYZ9csPP/zw7LXXXhk6dGhGjBiRv/71ry0yT6B8Lu8JrHAefvjh7LzzzuncuXM6deqUHXbYIffee2+DMfPnz8+oUaMyYMCAtGvXLquuumq22Wab3HLLLfVjJk+enIMPPjirr756ampq0qdPn+y+++6NXsoBAKAlXXrppVlllVXyhS98IXvuuWcuvfTShcZMnz493/72t7PWWmulpqYmq6++eg466KBMmzatfsycOXNy6qmn5mMf+1jatWuXPn365Etf+lKeeeaZJMntt9+eSqWS22+/vcG26y55NWbMmPplI0aMSKdOnfLMM89kl112ycorr5z9998/SXLnnXfmy1/+ctZYY43U1NSkX79++fa3v5233357oXlPmjQpe+21V3r06JH27dtnvfXWy/e+970kyW233ZZKpZJrrrlmofUuu+yyVCqVjBs3bonzBABWLItTSy2Jt99+O6NHj876669ff+nP9zvwwAOz5ZZbNmv7n/nMZ5Kkvkare84zzjgjH/vYxzJ69OiF1tltt90yfPjw3HzzzfV/B2vpeQLLnqYfsEJ5/PHH85nPfCaPPPJIvvOd7+Tkk0/Os88+m+222y733Xdf/bhTTz01o0aNyvbbb5/zzz8/3/ve97LGGmvkoYceqh8zbNiwXHPNNTn44INzwQUX5Jvf/GZmzZqVF154oYxdAwBWYJdeemm+9KUvpW3bttl3333z73//O/fff3/942+++WY+85nP5LzzzsuOO+6Yc889N0cccUQmTZqU//73v0nevRzUrrvumlGjRmXzzTfPWWedlaOPPjozZszIhAkTmjWvd955J0OGDEnPnj1z5plnZtiwYUmSK6+8Mm+99Va+9rWv5bzzzsuQIUNy3nnn5aCDDmqw/qOPPpqBAwfm1ltvzWGHHZZzzz03Q4cOzfXXX58k2W677dKvX79G/zB36aWXpn///hk0aFCz5g4ArDg+qJZaUnfddVdef/317LfffmnduvVSnOm76r5wvsoqqzR4zjfeeCP77bffIs/Mq6u1brjhhmUyT2DZc14usEI56aSTMn/+/Nx1111ZZ511krxb8Ky33nr5zne+kzvuuCNJcuONN2aXXXbJhRde2Oh2pk+fnnvuuSdnnHFGjj322PrlJ554YsvvBADAezz44IOZNGlSzjvvvCTJNttsk9VXXz2XXnppPvWpTyVJzjjjjEyYMCFXX3119thjj/p1TzrppBRFkSS55JJLMnbs2Jx99tn59re/XT/mhBNOqB+zpObOnZsvf/nLC33b/PTTT0/79u3rfz/88MOz7rrr5rvf/W5eeOGFrLHGGkmSo446KkVR5KGHHqpfliQ/+clPkiSVSiUHHHBAzj777MyYMSNdunRJkrz66qv5+9//Xn9GIADAoixOLbWkJk6cmCTZeOONl8ocZ8yYkWnTpmXOnDm57777MmrUqNTU1GTXXXetH/PEE08kSTbddNNFbqfusbr5Le15AuVzph+wwliwYEH+/ve/Z+jQofUNvyTp06dP9ttvv9x1112ZOXNmkqRr1655/PHH8+9//7vRbbVv3z5t27bN7bffnjfeeGOZzB8AoDGXXnppevXqle233z7Ju42wvffeO5dffnkWLFiQJPm///u/bLrppg0afnXqLuP0f//3f+nevXuOOuqoRY5pjq997WsLLXtvw2/27NmZNm1aPv3pT6coijz88MNJ3m3c/fOf/8whhxzSoOH3/vkcdNBBmTt3bq666qr6ZVdccUXeeeedHHDAAc2eNwCwYlicWmpJ1f19aeWVV14qcxw8eHB69OiRfv36Zc8990zHjh1z3XXXZfXVV68fM2vWrA98zrrH6ua3tOcJlE/TD1hhvPrqq3nrrbey3nrrLfTYBhtskNra2rz44otJkh/84AeZPn16Pvaxj2XjjTfOcccdl0cffbR+fE1NTU4//fT89a9/Ta9evfLZz342P/3pTzN58uRltj8AAAsWLMjll1+e7bffPs8++2yefvrpPP300xk4cGCmTJmSsWPHJnn3fi8bbbRRk9t65plnst566y3yclDN0aZNmwZ/jKrzwgsvZMSIEenWrVs6deqUHj16ZNttt03y7jfZk+Q///lPknzgvNdff/186lOfanCJz0svvTRbbbVV1l133aW1KwDAR9Di1lKLq+6LSZ07d07yv0bcB81h8uTJDX7mzZvXYMwvfvGL3HLLLbnqqquyyy67ZNq0aampqWkwpq5x19Rzvr8xuCTzBKqDph9AIz772c/mmWeeyUUXXZSNNtoov/3tb/PJT34yv/3tb+vHfOtb38pTTz2V0aNHp127djn55JOzwQYb1H87HQCgpd1666155ZVXcvnll2fAgAH1P3vttVeSNHqvuw9jUWf8Lepb8DU1NWnVqtVCYz//+c/nxhtvzPHHH59rr702t9xyS8aMGZMkqa2tXeJ5HXTQQbnjjjvy3//+N88880zuvfdeZ/kBAB9ocWupdu3aJUnefvvtRrfz1ltvNRi3/vrrJ0kee+yxD5zDiy++mD59+jT4ueeeexqM2XLLLTN48OAMGzYs1113XTbaaKPst99+efPNN+vHbLDBBknS4Evr71f32Mc//vElnidQHTT9gBVGjx490qFDhzz55JMLPTZp0qS0atUq/fr1q1/WrVu3HHzwwfnTn/6UF198MZtssklOPfXUBuv1798/xxxzTP7+979nwoQJmTdvXs4666yW3hUAgCTv/iGqZ8+eufLKKxf62XfffXPNNdfk7bffTv/+/TNhwoQmt9W/f/88+eSTmT9//iLHrLLKKknevb/xez3//POLPefHHnssTz31VM4666wcf/zx2X333TN48OD07du3wbi6y7F/0LyTZJ999knr1q3zpz/9KZdeemlWWmml7L333os9JwBgxbS4tVRTf1NKkieffDIdOnRI9+7dk7x7X8BVVlklf/rTnz7wEqG9e/fOLbfc0uCnqfvytW7dOqNHj87LL7+c888/v375Nttsk65du+ayyy5b5HNecsklSVJ/L8AlmSdQHTT9gBVG69ats+OOO+Yvf/lLnnvuufrlU6ZMyWWXXZZtttmm/rIGr732WoN1O3XqlHXXXTdz585N8u43uObMmdNgTP/+/bPyyivXjwEAaElvv/12rr766uy6667Zc889F/o58sgjM2vWrFx33XUZNmxYHnnkkVxzzTULbacoiiTJsGHDMm3atAZ/PHr/mDXXXDOtW7fOP//5zwaPX3DBBYs979atWzfYZt3/n3vuuQ3G9ejRI5/97Gdz0UUX5YUXXmh0PnW6d++enXfeOX/84x9z6aWXZqeddqr/oxsAQGOWpJaq+5vS9ddfv1Bd8sILL+T666/PjjvuWF/ndOjQIccff3wmTpyY448/fqHaJUn++Mc/Zvz48WnXrl0GDx7c4Kfui1aLst1222XLLbfMOeecU//3qQ4dOuTYY4/Nk08+me9973sLrXPjjTdmzJgxGTJkSLbaaqslnidQHZbezRoAliMXXXRRbr755oWWn3rqqbnllluyzTbb5Otf/3ratGmTX//615k7d25++tOf1o/7+Mc/nu222y6bb755unXrlgceeCBXXXVVjjzyyCTJU089lR122CF77bVXPv7xj6dNmza55pprMmXKlOyzzz7LbD8BgBXXddddl1mzZuWLX/xio49vtdVW6dGjRy699NJcdtllueqqq/LlL385hxxySDbffPO8/vrrue666/KrX/0qm266aQ466KBccsklGTlyZMaPH5/PfOYzmT17dv7xj3/k61//enbfffd06dIlX/7yl3PeeeelUqmkf//+ueGGGzJ16tTFnvf666+f/v3759hjj81LL72Uzp075//+7//yxhtvLDT25z//ebbZZpt88pOfzOGHH5611147zz33XG688cb861//ajD2oIMOyp577pkkOe200xY/SABghbQktdTee++dH//4x9lqq63q65K11lorzz33XC688MJUKpX8+Mc/brD+cccdl8cffzxnnXVWbrvttuy5557p3bt3Jk+enGuvvTbjx49f6DKeS+K4447Ll7/85YwZMyZHHHFEkuSEE07Iww8/nNNPPz3jxo3LsGHD0r59+9x111354x//mA022CC///3vl+k8gWWsAPgIufjii4ski/x58cUXi4ceeqgYMmRI0alTp6JDhw7F9ttvX9xzzz0NtvPDH/6w2HLLLYuuXbsW7du3L9Zff/3iRz/6UTFv3ryiKIpi2rRpxTe+8Y1i/fXXLzp27Fh06dKlGDhwYPHnP/+5jN0GAFZAu+22W9GuXbti9uzZixwzYsSIYqWVViqmTZtWvPbaa8WRRx5ZrLbaakXbtm2L1VdfvRg+fHgxbdq0+vFvvfVW8b3vfa9Ye+21i5VWWqno3bt3seeeexbPPPNM/ZhXX321GDZsWNGhQ4dilVVWKb761a8WEyZMKJIUF198cf244cOHFx07dmx0Xk888UQxePDgolOnTkX37t2Lww47rHjkkUcW2kZRFMWECROKPfbYo+jatWvRrl27Yr311itOPvnkhbY5d+7cYpVVVim6dOlSvP3224uZIgCwolrSWqooimLixInF3nvvXfTs2bNo06ZN0bNnz2KfffYpJk6cuMhtXHXVVcWOO+5YdOvWrWjTpk3Rp0+fYu+99y5uv/32D5xj3d+57r///oUeW7BgQdG/f/+if//+xTvvvNNg+cUXX1xsvfXWRefOnYt27doVG264YTFq1KjizTffbJF5AsuPSlE0cs4uAAAAVJF33nknffv2zW677Zbf/e53ZU8HAABgmXNPPwAAAKretddem1dffTUHHXRQ2VMBAAAohTP9AAAAqFr33XdfHn300Zx22mnp3r17HnroobKnBAAAUApn+gEAAFC1fvnLX+ZrX/taevbsmUsuuaTs6QAAAJTGmX4AAAAAAABQ5ZzpBwAAAAAAAFVO0w8AAAAAAACqXJuyJ1CG2travPzyy1l55ZVTqVTKng4AUAWKosisWbPSt2/ftGq1Yn9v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9NFHl/GsAACqg1oKAKD5Psq1lKYfALDMHXroobnlllvy3//+d6HHLr744myxxRbZZJNNSpgZAMDyTy0FANB8H+VaStMPAHjX1VenzeabJx06JJtumlx9dYs91a677poePXpkzJgxDZa/+eabufLKKzN06NDsu+++WW211dKhQ4dsvPHG+dOf/tRi8wEA+NDUUgAAzaeWWio0/QDgo6Yoktmzl+znsstS2XPPZMKEVObMSR57LBk2LLnssiXbTlEs1hTbtGmTgw46KGPGjEnxnnWuvPLKLFiwIAcccEA233zz3HjjjZkwYUIOP/zwHHjggRk/fnxLpQYA8C61FABA86mlStWm7AkAAEvZW28lnTo1a9VKXaFT99/991+yDbz5ZtKx42INPeSQQ3LGGWfkjjvuyHbbbZfk3UsoDBs2LGuuuWaOPfbY+rFHHXVU/va3v+XPf/5zttxyyyWbEwDAklBLAQA0n1qqVM70AwBKsf766+fTn/50LrrooiTJ008/nTvvvDOHHnpoFixYkNNOOy0bb7xxunXrlk6dOuVvf/tbXnjhhZJnDQCwfFBLAQA030e1lnKmHwB81HTo8O43m5bEVlulePzx/32jKkkqlWSjjZJx45bsuZfAoYcemqOOOiq/+MUvcvHFF6d///7Zdtttc/rpp+fcc8/NOeeck4033jgdO3bMt771rcybN2+Jtg8AsMTUUgAAzaeWKpWmHwB81FQqi30pg3qjRqUybFiKSuXdAqtSefdSCqNGLfm2lsBee+2Vo48+OpdddlkuueSSfO1rX0ulUsndd9+d3XffPQcccECSpLa2Nk899VQ+/vGPt9hcAACSqKUAAD4MtVSpXN4TAEi+9KUUV12VYuONU7Rrl2yySXL11ckee7To03bq1Cl77713TjzxxLzyyisZMWJEkmTAgAG55ZZbcs8992TixIn56le/milTprToXAAAmk0tBQDQfGqppUbTDwB415e+lAUPPPDuDZf/9a8WL6zqHHrooXnjjTcyZMiQ9O3bN0ly0kkn5ZOf/GSGDBmS7bbbLr17987QoUOXyXwAAJpFLQUA0HxqqaXC5T0BgFINGjQoxXuv2Z6kW7duufbaa5tc7/bbb2+5SQEAVAm1FABA833UaqkWP9PvF7/4RdZaa620a9cuAwcOzPjx45scf+WVV2b99ddPu3btsvHGG+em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XLbaaqskyRNPPJEf/OAHue+++/Kf//xnseYzd+7czJ07t/73mTNnJklqa2tTW1vbrH38KKutrU1RFLIpifzLJf9yyb9c8m/assxFLVXdHEvlkn+55F8u+ZdL/k1TS6mlFpdjqVzyL5f8yyX/csm/aYubS4s0/SZPnpyePXs2fKI2bdKtW7dMnjx5keu0bds2Xbt2bbC8V69e9evMnTs3++67b84444ysscYai11cjR49OqNGjVpo+auvvpo5c+Ys1jZWJLW1tZkxY0aKokirVi12BVgWQf7lkn+55F8u+Tdt1qxZy+y51FLVzbFULvmXS/7lkn+55N80tZRaanE5lsol/3LJv1zyL5f8m7a4tdQSNf1OOOGEnH766U2OmThx4pJscomceOKJ2WCDDXLAAQcs8XojR46s/33mzJnp169fevTokc6dOy/taVa92traVCqV9OjRw8FVAvmXS/7lkn+55N+0du3afehtqKVWDI6lcsm/XPIvl/zLJf+mqaXUUovLsVQu+ZdL/uWSf7nk37TFraWWqOl3zDHHZMSIEU2OWWedddK7d+9MnTq1wfJ33nknr7/+enr37t3oer179868efMyffr0Bt+qmjJlSv06t956ax577LFcddVVSZKiKJIk3bt3z/e+971GvzWVJDU1NampqVloeatWrbx5FqFSqcinRPIvl/zLJf9yyX/RlkYmaqkVh2OpXPIvl/zLJf9yyX/R1FJqqSXhWCqX/Msl/3LJv1zyX7TFzWSJmn49evRIjx49PnDcoEGDMn369Dz44IPZfPPNk7xbGNXW1mbgwIGNrrP55ptnpZVWytixYzNs2LAkyZNPPpkXXnghgwYNSpL83//9X95+++36de6///4ccsghufPOO9O/f/8l2RUAgGVOLQUA0HxqKQCAprXIPf022GCD7LTTTjnssMPyq1/9KvPnz8+RRx6ZffbZJ3379k2SvPTSS9lhhx1yySWXZMstt0yXLl1y6KGHZuTIkenWrVs6d+6co446KoMGDaq/WfL7C6hp06bVP9/7r7kOAFCt1FIAAM2nlgIAVlQt0vRLkksvvTRHHnlkdthhh7Rq1SrDhg3Lz3/+8/rH58+fnyeffDJvvfVW/bKf/exn9WPnzp2bIUOG5IILLmipKQIALLfUUgAAzaeWAgBWRJWi7gLkK5CZM2emS5cumTFjhhsmN6K2tjZTp05Nz549XTu3BPIvl/zLJf9yyb9p6of/kUXTHEvlkn+55F8u+ZdL/k1TP/yPLJrmWCqX/Msl/3LJv1zyb9ri1g+SAwAAAAAAgCqn6QcAAAAAAABVTtMPAAAAAAAAqpymHwAAAAAAAFQ5TT8AAAAAAACocpp+AAAAAAAAUOU0/QAAAAAAAKDKafoBAAAAAABAldP0AwAAAAAAgCqn6QcAAAAAAABVTtMPAAAAAAAAqpymHwAAAAAAAFQ5TT8AAAAAAACocpp+AAAAAAAAUOU0/QAAAAAAAKDKafoBAAAAAABAldP0AwAAAAAAgCqn6QcAAAAAAABVTtMPAAAAAAAAqpymHwAAAAAAAFQ5TT8AAAAAAACocpp+AAAAAAAAUOU0/QAAAAAAAKDKafoBAAAAAABAldP0AwAAAAAAgCqn6QcAAAAAAABVTtMPAAAAAAAAqpymHwAAAAAAAFQ5TT8AAAAAAACocpp+AAAAAAAAUOU0/QAAAAAAAKDKafoBAAAAAABAldP0AwAAAAAAgCqn6QcAAAAAAABVTtMPAAAAAAAAqpymHwAAAAAAAFQ5TT8AAAAAAACocpp+AAAAAAAAUOU0/QAAAAAAAKDKafoBAAAAAABAldP0AwAAAAAAgCqn6QcAAAAAAABVTtMPAAAAAAAAqlybsidQhqIokiQzZ84seSbLp9ra2syaNSvt2rVLq1b6wsua/Msl/3LJv1zyb1pd3VBXR6zI1FJNcyyVS/7lkn+55F8u+TdNLfU/aqmmOZbKJf9yyb9c8i+X/Ju2uLXUCtn0mzVrVpKkX79+Jc8EAKg2s2bNSpcuXcqeRqnUUgBAc6ml1FIAQPN9UC1VKVbAr1jV1tbm5Zdfzsorr5xKpVL2dJY7M2fOTL9+/fLiiy+mc+fOZU9nhSP/csm/XPIvl/ybVhRFZs2alb59+67w3zhTSzXNsVQu+ZdL/uWSf7nk3zS11P+opZrmWCqX/Msl/3LJv1zyb9ri1lIr5Jl+rVq1yuqrr172NJZ7nTt3dnCVSP7lkn+55F8u+S/aiv6t9DpqqcXjWCqX/Msl/3LJv1zyXzS11LvUUovHsVQu+ZdL/uWSf7nkv2iLU0ut2F+tAgAAAAAAgI8ATT8AAAAAAACocpp+LKSmpiannHJKampqyp7KCkn+5ZJ/ueRfLvnD0uFYKpf8yyX/csm/XPKHpcOxVC75l0v+5ZJ/ueS/dFSKoijKngQAAAAAAADQfM70AwAAAAAAgCqn6QcAAAAAAABVTtMPAAAAAAAAqpym3wro9ddfz/7775/OnTuna9euOfTQQ/Pmm282uc6cOXPyjW98I6uuumo6deqUYcOGZcqUKY2Ofe2117L66qunUqlk+vTpLbAH1a0l8n/kkUey7777pl+/fmnfvn022GCDnHvuuS29K1XjF7/4RdZaa620a9cuAwcOzPjx45scf+WVV2b99ddPu3btsvHGG+emm25q8HhRFPn+97+fPn36pH379hk8eHD+/e9/t+QuVLWlmf/8+fNz/PHHZ+ONN07Hjh3Tt2/fHHTQQXn55Zdbejeq1tJ+/7/XEUcckUqlknPOOWcpzxqWb2qpcqmllj21VLnUUuVSS8HSp5Yql1pq2VNLlUstVS61VAkKVjg77bRTsemmmxb33ntvceeddxbrrrtuse+++za5zhFHHFH069evGDt2bPHAAw8UW221VfHpT3+60bG77757sfPOOxdJijfeeKMF9qC6tUT+v/vd74pvfvObxe23314888wzxR/+8Ieiffv2xXnnndfSu7Pcu/zyy4u2bdsWF110UfH4448Xhx12WNG1a9diypQpjY6/++67i9atWxc//elPiyeeeKI46aSTipVWWql47LHH6sf85Cc/Kbp06VJce+21xSOPPFJ88YtfLNZee+3i7bffXla7VTWWdv7Tp08vBg8eXFxxxRXFpEmTinHjxhVbbrllsfnmmy/L3aoaLfH+r3P11VcXm266adG3b9/iZz/7WQvvCSxf1FLlUkstW2qpcqmlyqWWgpahliqXWmrZUkuVSy1VLrVUOTT9VjBPPPFEkaS4//7765f99a9/LSqVSvHSSy81us706dOLlVZaqbjyyivrl02cOLFIUowbN67B2AsuuKDYdttti7FjxyquGtHS+b/X17/+9WL77bdfepOvUltuuWXxjW98o/73BQsWFH379i1Gjx7d6Pi99tqr+MIXvtBg2cCBA4uvfvWrRVEURW1tbdG7d+/ijDPOqH98+vTpRU1NTfGnP/2pBfagui3t/Bszfvz4Iknx/PPPL51Jf4S0VP7//e9/i9VWW62YMGFCseaaayquWKGopcqlllr21FLlUkuVSy0FS59aqlxqqWVPLVUutVS51FLlcHnPFcy4cePStWvXbLHFFvXLBg8enFatWuW+++5rdJ0HH3ww8+fPz+DBg+uXrb/++lljjTUybty4+mVPPPFEfvCDH+SSSy5Jq1beWo1pyfzfb8aMGenWrdvSm3wVmjdvXh588MEG2bVq1SqDBw9eZHbjxo1rMD5JhgwZUj/+2WefzeTJkxuM6dKlSwYOHNjk67Eiaon8GzNjxoxUKpV07dp1qcz7o6Kl8q+trc2BBx6Y4447LhtuuGHLTB6WY2qpcqmlli21VLnUUuVSS0HLUEuVSy21bKmlyqWWKpdaqjz+BVzBTJ48OT179mywrE2bNunWrVsmT568yHXatm270AdXr1696teZO3du9t1335xxxhlZY401WmTuHwUtlf/73XPPPbniiity+OGHL5V5V6tp06ZlwYIF6dWrV4PlTWU3efLkJsfX/XdJtrmiaon832/OnDk5/vjjs++++6Zz585LZ+IfES2V/+mnn542bdrkm9/85tKfNFQBtVS51FLLllqqXGqpcqmloGWopcqlllq21FLlUkuVSy1VHk2/j4gTTjghlUqlyZ9Jkya12POfeOKJ2WCDDXLAAQe02HMsz8rO/70mTJiQ3XffPaecckp23HHHZfKcUIb58+dnr732SlEU+eUvf1n2dFYIDz74YM4999yMGTMmlUql7OnAUlX2v+VqKbUULGtqqWVPLcVHWdn/lqul1FKwrKmllj211OJpU/YEWDqOOeaYjBgxoskx66yzTnr37p2pU6c2WP7OO+/k9ddfT+/evRtdr3fv3pk3b16mT5/e4Fs9U6ZMqV/n1ltvzWOPPZarrroqSVIURZKke/fu+d73vpdRo0Y1c8+qQ9n513niiSeyww475PDDD89JJ53UrH35KOnevXtat26dKVOmNFjeWHZ1evfu3eT4uv9OmTIlffr0aTBms802W4qzr34tkX+dusLq+eefz6233urbVI1oifzvvPPOTJ06tcE3ZxcsWJBjjjkm55xzTp577rmluxOwDJX9b7laSi21PFJLlUstVS61FCyZsv8tV0uppZZHaqlyqaXKpZYqUZk3FGTZq7th7wMPPFC/7G9/+9ti3bD3qquuql82adKkBjfsffrpp4vHHnus/ueiiy4qkhT33HNPMWXKlJbdqSrSUvkXRVFMmDCh6NmzZ3Hccce13A5UoS233LI48sgj639fsGBBsdpqqzV5w9hdd921wbJBgwYtdMPkM888s/7xGTNmuGHyIizt/IuiKObNm1cMHTq02HDDDYupU6e2zMQ/IpZ2/tOmTWvwWf/YY48Vffv2LY4//vhi0qRJLbcjsBxRS5VLLbXsqaXKpZYql1oKlj61VLnUUsueWqpcaqlyqaXKoem3Atppp52KT3ziE8V9991X3HXXXcWAAQOKfffdt/7x//73v8V6661X3HffffXLjjjiiGKNNdYobr311uKBBx4oBg0aVAwaNGiRz3HbbbcVSYo33nijJXelKrVE/o899ljRo0eP4oADDiheeeWV+h//8BTF5ZdfXtTU1BRjxowpnnjiieLwww8vunbtWkyePLkoiqI48MADixNOOKF+/N133120adOmOPPMM4uJEycWp5xySrHSSisVjz32WP2Yn/zkJ0XXrl2Lv/zlL8Wjjz5a7L777sXaa69dvP3228t8/5Z3Szv/efPmFV/84heL1VdfvfjXv/7V4P0+d+7cUvZxedYS7//3W3PNNYuf/exnLb0rsFxRS5VLLbVsqaXKpZYql1oKWoZaqlxqqWVLLVUutVS51FLl0PRbAb322mvFvvvuW3Tq1Kno3LlzcfDBBxezZs2qf/zZZ58tkhS33XZb/bK33367+PrXv16sssoqRYcOHYo99tijeOWVVxb5HIqrRWuJ/E855ZQiyUI/a6655jLcs+XXeeedV6yxxhpF27Ztiy233LK499576x/bdttti+HDhzcY/+c//7n42Mc+VrRt27bYcMMNixtvvLHB47W1tcXJJ59c9OrVq6ipqSl22GGH4sknn1wWu1KVlmb+dcdHYz/vPWb4n6X9/n8/xRUrIrVUudRSy55aqlxqqXKppWDpU0uVSy217KmlyqWWKpdaatmrFMX/v8g1AAAAAAAAUJValT0BAAAAAAAA4MPR9AMAAAAAAIAqp+kHAAAAAAAAVU7TDwAAAAAAAKqcph8AAAAAAABUOU0/AAAAAAAAqHKafgAAAAAAAFDlNP0AAAAAAACgymn6ASwFlUol1157bdnTAACoSmopAIDmU0sBdTT9gKo3YsSIVCqVhX522mmnsqcGALDcU0sBADSfWgpYnrQpewIAS8NOO+2Uiy++uMGympqakmYDAFBd1FIAAM2nlgKWF870Az4Sampq0rt37wY/q6yySpJ3L3Hwy1/+MjvvvHPat2+fddZZJ1dddVWD9R977LF87nOfS/v27bPqqqvm8MMPz5tvvtlgzEUXXZQNN9wwNTU16dOnT4488sgGj0+bNi177LFHOnTokAEDBuS6665r2Z0GAFhK1FIAAM2nlgKWF5p+wArh5JNPzrBhw/LII49k//33zz777JOJEycmSWbPnp0hQ4ZklVVWyf33358rr7wy//jHPxoUT7/85S/zjW98I4cffngee+yxXHfddVl33XUbPMeoUaOy11575dFHH80uu+yS/fffP6+//voy3U8AgJaglgIAaD61FLDMFABVbvjw4UXr1q2Ljh07Nvj50Y9+VBRFUSQpjjjiiAbrDBw4sPja175WFEVRXHjhhcUqq6xSvPnmm/WP33jjjUWrVq2KyZMnF0VRFH379i2+973vLXIOSYqTTjqp/vc333yzSFL89a9/XWr7CQDQEtRSAADNp5YClifu6Qd8JGy//fb55S9/2WBZt27d6v9/0KBBDR4bNGhQ/vWvfyVJJk6cmE033TQdO3asf3zrrbdObW1tnnzyyVQqlbz88svZYYcdmpzDJptsUv//HTt2TOfOnTN16tTm7hIAwDKjlgIAaD61FLC80PQDPhI6duy40GUNlpb27dsv1riVVlqpwe+VSiW1tbUtMSUAgKVKLQUA0HxqKWB54Z5+wArh3nvvXej3DTbYIEmywQYb5JFHHsns2bPrH7/77rvTqlWrrLfeell55ZWz1lprZezYsct0zgAAywu1FABA86mlgGXFmX7AR8LcuXMzefLkBsvatGmT7t27J0muvPLKbLHFFtlmm21y6aWXZvz48fnd736XJNl///1zyimnZPjw4Tn11FPz6quv5qijjsqBBx6YXr16JUlOPfXUHHHEEenZs2d23nnnzJo1K3fffXeOOuqoZbujAAAtQC0FANB8ailgeaHpB3wk3HzzzenTp0+DZeutt14mTZqUJBk1alQuv/zyfP3rX0+fPn3ypz/9KR//+MeTJB06dMjf/va3HH300fnUpz6VDh06ZNiwYTn77LPrtzV8+PDMmTMnP/vZz3Lssceme/fu2XPPPZfdDgIAtCC1FABA86mlgOVFpSiKouxJALSkSqWSa665JkOHDi17KgAAVUctBQDQfGopYFlyTz8AAAAAAACocpp+AAAAAAAAUOVc3hMAAAAAAACqnDP9AAAAAAAAoMpp+gEAAAAAAECV0/QDAAAAAACAKqfpBwAAAAAAAFXu/7VnByQAAAAAgv6/bkegN5R+AAAAAAAAMCf9AAAAAAAAYE76AQAAAAAAwJz0AwAAAAAAgDnpBwAAAAAAAHMB9vB4UWrxJmwAAAAASUVORK5CYII=\n"
+     },
+     "metadata": {}
+    },
+    {
+     "output_type": "display_data",
+     "data": {
+      "text/plain": [
+       "<Figure size 600x500 with 2 Axes>"
+      ],
+      "image/png": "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fPbZZ0hMTISrqytGjhyJGTNmSH0mT56M9PR0jBgxAklJSWjZsiUOHDgAMzMzqU94eDhGjx6NDh06QC6Xw9fXF0uWLNEqFj6nhug/hM+pISoZJfqcmh7f6/ycz3aP1Pk5SwIrNURERPqMn/0k4URhIiIiMgis1BAREemzUp5TU5YwqSEiItJnHH6SML0jIiIig8BKDRERkR6TsVIjYaWGiIiIDAIrNURERHqMlRoVJjVERET6jDmNhMNPREREZBBYqSEiItJjHH5SYaWGiIiIDAIrNURERHqMlRoVJjVERER6jEmNCoefiIiIyCCwUkNERKTHWKlRYaWGiIiIDAIrNURERPqMhRoJkxoiIiI9xuEnFY2Sml69eml8wh07dhQ5GCIiIqKi0iipsba2Lu44iIiIqAhYqVHRKKlZu3ZtccdBRERE9EY4p4aIiEiPsVKjUqSkZvv27di6dStiY2ORmZmptu+PP/7QSWBERET0ekxqVLR+Ts2SJUswdOhQODk54dy5c2jatCns7e1x69YtdOnSpThiJCIiInotrZOa5cuXY+XKlVi6dClMTU0xefJkREREYOzYsUhOTi6OGImIiKgwsmLY9JTWSU1sbCzee+89AIC5uTlSU1MBAIMGDcKmTZt0Gx0RERGRhrROapydnfH48WMAQKVKlXD69GkAwO3btyGE0G10RERE9EoymUznm77SOqlp37499uzZAwAYOnQoJkyYgI4dO+LDDz/EBx98oPMAiYiIqHBMalS0Xv20cuVK5ObmAgD8/f1hb2+PU6dO4f3338fIkSN1HiARERGRJrROauRyOeRyVYGnX79+6Nevn06DIiIiIs3oc2VF17QefgKA48ePY+DAgfD09MS///4LAAgLC8OJEyd0GhwRERG9Blc/SbROan766Sd4e3vD3Nwc586dg1KpBAAkJydj/vz5Og+QiIiISBNaJzVz585FaGgoVq1aBRMTE6m9RYsWfJowERFRCeNEYRWtk5pr166hdevW+dqtra2RlJSki5iIiIiItFak59TcuHEjX/uJEydQtWpVnQRFREREmmGlRkXrpGb48OEYN24coqOjIZPJEBcXh/DwcEyaNAmjRo0qjhiJiIioEExqVLROaqZMmYL+/fujQ4cOSEtLQ+vWrfHJJ59g5MiRGDNmTHHESERERGVUlSpVCkyM/P39AQAZGRnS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rV69GpaWltK+nJwcHDt2jHNqiIiIqNRonNQsWrQIwPNKTWhoKIyMjKR9pqamqFKlCkJDQ3UfIRERERWOpRqJxknN7du3AQDt2rXDjh07YGtrW2xBERERkWZKe/VTWaL1nJrffvutOOIgIiIieiNaf0yCr68vvvrqq3ztISEh6NOnj06CIiIiIs3IZLrf9JXWSc2xY8fQtWvXfO1dunTBsWPHdBIUERERkba0Hn5KS0srcOm2iYkJUlJSdBIUERERaUaPCys6p3Wlpm7dutiyZUu+9s2bN2v1+QxERESkA8XxMd16SutKzfTp09GrVy/cvHkT7du3BwBERkZi06ZN2LZtm84DJCIiItKE1klN9+7dsWvXLsyfPx/bt2+Hubk56tWrh0OHDqFNmzbFESMREREVgku6VbROagDAx8cHPj4++dr//PNP1KlT542DIiIiItKW1nNqXpaamoqVK1eiadOmePfdd3URExEREWmIS7pVipzUHDt2DIMHD4aLiwsWLlyI9u3b4/Tp07qMjYiIiF6D84RVtBp+io+Px7p167BmzRqkpKSgb9++UCqV2LVrF1c+ERERUanSuFLTvXt31KpVCxcvXsTixYsRFxeHpUuXFmdsRERE9Dos1Ug0rtTs378fY8eOxahRo1CjRo3ijImIiIhIaxpXak6cOIHU1FQ0atQIzZo1w3fffYeHDx8WZ2xERET0GrJi+E9faZzUNG/eHKtWrcL9+/cxcuRIbN68Ga6ursjNzUVERARSU1OLM04iIiIqAFc/qWi9+snCwgIff/wxTpw4gUuXLmHixIlYsGABHB0d8f777xdHjERERESv9UbPqalVqxZCQkJw7949bNq0SVcxERERkYY4T1jljR++BwBGRkbo2bMn9uzZo4vTEREREWmtSB+TQERERGWEPpdWdIxJDRERkR7T59VKuqaT4SciIiKi0sZKDRERkR7T5yXYusZKDRERERkEVmqIiIj0GAs1KkxqiIiI9BmzGgmHn4iIiMggsFJDRESkx7ikW4WVGiIiIjIIrNQQERHpMS7pVmFSQ0REpMeY06hw+ImIiIgMAis1RERE+oylGgkrNURERGQQmNQQERHpMVkx/KetY8eOoXv37nB1dYVMJsOuXbvU9gshMGPGDLi4uMDc3BxeXl64fv26Wp/Hjx9jwIABsLKygo2NDYYNG4a0tDSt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\n"
+     },
+     "metadata": {}
+    },
+    {
+     "output_type": "stream",
+     "name": "stdout",
+     "text": [
+      "Plots saved to Drive.\n"
+     ]
+    }
+   ],
+   "source": [
+    "# CELL 14 \u2014 Training curves + confusion matrix\n",
+    "fig, axes = plt.subplots(1, 3, figsize=(18, 5))\n",
+    "fig.suptitle('TimeSformer Deepfake Detection \u2014 Identity-Split Training', fontsize=14)\n",
+    "\n",
+    "for ax, (title, tk, vk) in zip(axes, [\n",
+    "    ('Loss',     'train_loss', 'val_loss'),\n",
+    "    ('Accuracy', 'train_acc',  'val_acc'),\n",
+    "    ('AUC-ROC',  'train_auc',  'val_auc'),\n",
+    "]):\n",
+    "    ep = range(1, len(history[tk]) + 1)\n",
+    "    ax.plot(ep, history[tk], 'b-o', label='Train', markersize=4)\n",
+    "    ax.plot(ep, history[vk], 'r-o', label='Val',   markersize=4)\n",
+    "    ax.set_title(title)\n",
+    "    ax.set_xlabel('Epoch')\n",
+    "    ax.legend()\n",
+    "    ax.grid(True, alpha=0.3)\n",
+    "\n",
+    "plt.tight_layout()\n",
+    "plt.savefig(os.path.join(SAVE_DIR, 'curves_v2.png'), dpi=150)\n",
+    "plt.show()\n",
+    "\n",
+    "cm = confusion_matrix(all_labels, all_preds)\n",
+    "plt.figure(figsize=(6, 5))\n",
+    "sns.heatmap(cm, annot=True, fmt='d', cmap='Blues',\n",
+    "            xticklabels=['Pred Real', 'Pred Fake'],\n",
+    "            yticklabels=['Actual Real', 'Actual Fake'])\n",
+    "plt.title(f'Confusion Matrix \u2014 AUC:{test_auc:.4f}  Acc:{test_acc:.4f}')\n",
+    "plt.tight_layout()\n",
+    "plt.savefig(os.path.join(SAVE_DIR, 'confusion_v2.png'), dpi=150)\n",
+    "plt.show()\n",
+    "print('Plots saved to Drive.')"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "source": [],
+   "metadata": {
+    "id": "UvQ4Lzo5rb53"
+   },
+   "execution_count": null,
+   "outputs": []
+  }
+ ]
+}
